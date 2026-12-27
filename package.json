@@ -2,11 +2,12 @@
   "name": "dwall-e-landing",
   "version": "1.0.0",
   "private": true,
-  "description": "Presentation / landing page for the dwall-e physics lab: a static site with recordings of the simulations.",
+  "description": "Landing page for the dwall-e physics and biology labs: a static site with recordings of the simulations.",
   "scripts": {
     "data": "node tools/build-data.cjs && node tools/build-pages.cjs",
     "pages": "node tools/build-pages.cjs",
     "record": "node tools/run-electron.cjs tools/record.cjs",
+    "og": "node tools/run-electron.cjs tools/og.cjs",
     "serve": "node tools/serve.cjs"
   },
   "license": "UNLICENSED"

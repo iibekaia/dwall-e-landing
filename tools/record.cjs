@@ -1,7 +1,7 @@
 /**
- * Records the landing page media from the dwall-e app's production build.
+ * Records the landing page media from the production builds of the dwall-e apps (physics and biology).
  *
- *   npm run record          (see package.json; needs the dwall-e project next to this one, built with "npm run build")
+ *   npm run record          (see package.json; needs the dwall-e project next to this one, with both apps built)
  *
  * For every clip in clips.json and every language it opens the simulation in a hidden, off-screen Electron
  * window (full-screen view, dark theme), films the scene with the browser's own MediaRecorder and writes
@@ -9,9 +9,11 @@
  * It also takes screenshots of the app: media/<lang>/screen-*.jpg. Nothing is downloaded: Electron already
  * contains the video encoders.
  *
- * Environment (optional): DWALLE = path of the dwall-e project (default ../dwall-e),
- * ONLY = comma-separated clip ids, LANGS = ka,en, SCREENS = 0 to skip the screenshots, CLIPS = 0 to take
+ * Environment (optional): DWALLE = path of the dwall-e project (default ../dwall-e), DIST = folder with the builds
+ * (default DWALLE/dist),
+ * ONLY = comma-separated clip ids (no screenshots then), SHOTS = comma-separated screenshot names, LANGS = ka,en, SCREENS = 0 to skip the screenshots, CLIPS = 0 to take
  * only the screenshots,
+ * LOG = name of the log file (to run several recordings at once),
  * SOFTWARE_GL = 1 to draw WebGL on the CPU (SwiftShader) on machines without a usable GPU, where 3D scenes come out black.
  */
 const { app, BrowserWindow, ipcMain } = require('electron');
@@ -22,13 +24,19 @@ const path = require('node:path');
 const HERE = __dirname;
 const ROOT = path.resolve(HERE, '..');
 const DWALLE = path.resolve(ROOT, process.env.DWALLE ?? path.join('..', 'dwall-e'));
-const DIST = path.join(DWALLE, 'dist', 'dwall-e', 'browser');
+const BUILDS = path.resolve(process.env.DIST ?? path.join(DWALLE, 'dist'));
+// Every subject is an app of its own: its build folder and the prefix of its saved data.
+const SUBJECTS = {
+  physics: { dist: path.join(BUILDS, 'dwall-e', 'browser'), storage: 'dwall-e:' },
+  biology: { dist: path.join(BUILDS, 'biology', 'browser'), storage: 'dwall-e-biology:' },
+};
 const CONFIG = JSON.parse(fs.readFileSync(path.join(HERE, 'clips.json'), 'utf8'));
 const ONLY = process.env.ONLY ? process.env.ONLY.split(',') : null;
+const SHOTS = process.env.SHOTS ? process.env.SHOTS.split(',') : null;
 const LANGS = (process.env.LANGS ?? 'ka,en').split(',');
 const SCREENS = process.env.SCREENS !== '0';
 const CLIPS = process.env.CLIPS !== '0';
-const LOG = path.join(HERE, 'record.log');
+const LOG = path.join(HERE, process.env.LOG ?? 'record.log');
 const SOFTWARE_GL = process.env.SOFTWARE_GL === '1';
 let failures = 0;
 if (SOFTWARE_GL) {
@@ -38,18 +46,18 @@ if (SOFTWARE_GL) {
 }
 const TYPES = { '.js': 'text/javascript', '.css': 'text/css', '.html': 'text/html', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.ico': 'image/x-icon' };
 const TEXT = {
-  ka: { fullscreen: 'სრულ ეკრანზე', start: 'დაწყება', lab: ['სიბრტყის დამატება', 'სხეულის დამატება', 'სიჩქარის ვექტორის ჩვენება', 'გაშვება'] },
-  en: { fullscreen: 'Full screen', start: 'Play', lab: ['Add ramp', 'Add body', 'Show velocity vector', 'Run'] },
+  ka: { fullscreen: 'სრულ ეკრანზე', start: 'დაწყება' },
+  en: { fullscreen: 'Full screen', start: 'Play' },
 };
 
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = (...a) => fs.appendFileSync(LOG, a.join(' ') + '\n');
 
-// A tiny static server for the app build (single-page app: unknown paths serve index.html).
-const server = http.createServer((req, res) => {
+// A tiny static server per app build (single-page app: unknown paths serve index.html).
+const serve = (dist) => http.createServer((req, res) => {
   const url = decodeURIComponent(req.url.split('?')[0]);
-  let file = path.join(DIST, url);
-  if (!file.startsWith(DIST) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) file = path.join(DIST, 'index.html');
+  let file = path.join(dist, url);
+  if (!file.startsWith(dist) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) file = path.join(dist, 'index.html');
   res.writeHead(200, { 'Content-Type': TYPES[path.extname(file)] ?? 'application/octet-stream' });
   fs.createReadStream(file).pipe(res);
 });
@@ -76,19 +84,19 @@ const HELPERS = `
 `;
 
 // annotations: false hides the drawing pen from the films; the screenshots keep it, as the app shows it.
-async function openApp(win, base, lang, route, { annotations = true } = {}) {
+async function openApp(win, { base, storage }, lang, route, { annotations = true, theme = CONFIG.theme } = {}) {
   await win.loadURL(base + '/');
   await win.webContents.executeJavaScript(
-    `localStorage.setItem('dwall-e:role', 'researcher'); localStorage.setItem('dwall-e:settings', JSON.stringify({ version: 1, theme: '${CONFIG.theme}', language: '${lang}', level: '${CONFIG.level}', levelChosen: true, fontScale: 1, reducedMotion: false, theoryMarker: true, annotations: ${annotations}, volume: 0 })); true`,
+    `localStorage.setItem('${storage}settings', JSON.stringify({ version: 2, theme: '${theme}', language: '${lang}', level: '${CONFIG.level}', levelChosen: true, fontScale: 1, reducedMotion: false, theoryMarker: true, annotations: ${annotations}, volume: 0 })); true`,
   );
   await win.loadURL(base + route);
   await wait(2500);
   await win.webContents.executeJavaScript(HELPERS);
 }
 
-async function recordClip(win, recorder, base, lang, clip, outDir) {
+async function recordClip(win, recorder, site, lang, clip, outDir) {
   const t = TEXT[lang];
-  await openApp(win, base, lang, '/sim/' + clip.id, { annotations: false });
+  await openApp(win, site, lang, '/sim/' + clip.id, { annotations: false });
   for (const action of clip.actions ?? []) {
     if (action.select) await win.webContents.executeJavaScript(`window.__select(${JSON.stringify(action.select)})`);
     if (action.clickText) await win.webContents.executeJavaScript(`(window.__find(${JSON.stringify(action.clickText)}) || {}).click?.(); true`);
@@ -106,7 +114,8 @@ async function recordClip(win, recorder, base, lang, clip, outDir) {
     const started = await win.webContents.executeJavaScript(`(() => { const button = window.__find(${JSON.stringify(t.start)}); if (!button) return false; button.click(); return true; })()`);
     if (!started) throw new Error('Play button not found for ' + clip.id);
   }
-  await wait(400);
+  // "warmup" seconds pass before the film starts, so it opens in the middle of the action.
+  await wait((clip.warmup ?? 0.4) * 1000);
   const rect = await win.webContents.executeJavaScript('window.__scene()');
   if (!rect) throw new Error('no scene canvas for ' + clip.id);
 
@@ -154,33 +163,37 @@ async function recordClip(win, recorder, base, lang, clip, outDir) {
   if (clip.requireMotion) log(lang, clip.id, 'motion verified:', changedPixels, 'changed pixels at 640x360');
 }
 
-async function screenshots(base, lang, outDir) {
+async function screenshots(sites, lang, outDir) {
   const win = new BrowserWindow({ show: false, width: 1440, height: 900, webPreferences: { offscreen: true, backgroundThrottling: false } });
-  const shots = [['home', '/'], ['simulation', '/sim/prism'], ['formulas', '/formulas'], ['category', '/topics/mechanics'], ['laboratory', '/laboratory', TEXT[lang].lab]];
-  for (const [name, route, clicks = []] of shots) {
-    await openApp(win, base, lang, route);
-    // The laboratory starts empty: put a ramp and a body in it and let the body roll for a moment.
-    for (const text of clicks) {
-      await win.webContents.executeJavaScript(`(window.__find(${JSON.stringify(text)}) || {}).click?.(); true`);
-      await wait(400);
+  for (const shot of CONFIG.screens.filter((x) => !SHOTS || SHOTS.includes(x.name))) {
+    await openApp(win, sites[shot.subject], lang, shot.route);
+    // Buttons to press first, by their text in each language (for example, open a ready experiment and run it).
+    for (const text of shot.clicks?.[lang] ?? []) {
+      const found = await win.webContents.executeJavaScript(`(() => { const b = window.__find(${JSON.stringify(text)}); b?.click(); return !!b; })()`);
+      if (!found) throw new Error(`Button "${text}" not found for the ${shot.name} screenshot`);
+      await wait(600);
     }
-    if (clicks.length) {
-      await win.webContents.executeJavaScript(`document.activeElement?.blur(); document.querySelectorAll('*').forEach((el) => el.scrollTop && (el.scrollTop = 0)); true`);
-      await wait(300);
-    } else await wait(1500);
+    await win.webContents.executeJavaScript(`document.activeElement?.blur(); document.querySelectorAll('*').forEach((el) => el.scrollTop && (el.scrollTop = 0)); true`);
+    await wait(shot.wait ?? 1500);
     const image = await win.webContents.capturePage();
-    fs.writeFileSync(path.join(outDir, `screen-${name}.jpg`), image.resize({ width: 1440, quality: 'best' }).toJPEG(84));
-    log(lang, 'screen', name);
+    fs.writeFileSync(path.join(outDir, `screen-${shot.name}.jpg`), image.resize({ width: 1440, quality: 'best' }).toJPEG(84));
+    log(lang, 'screen', shot.name);
   }
   win.destroy();
 }
 
 app.whenReady().then(async () => {
   fs.writeFileSync(LOG, '');
+  const servers = [];
+  const sites = {};
   try {
-    if (!fs.existsSync(path.join(DIST, 'index.html'))) throw new Error(`dwall-e build not found at ${DIST}: run "npm run build" in ${DWALLE}`);
-    await new Promise((r) => server.listen(0, '127.0.0.1', r));
-    const base = `http://127.0.0.1:${server.address().port}`;
+    for (const [subject, { dist, storage }] of Object.entries(SUBJECTS)) {
+      if (!fs.existsSync(path.join(dist, 'index.html'))) throw new Error(`The ${subject} build was not found at ${dist}: build it in ${DWALLE}`);
+      const server = serve(dist);
+      await new Promise((r) => server.listen(0, '127.0.0.1', r));
+      servers.push(server);
+      sites[subject] = { base: `http://127.0.0.1:${server.address().port}`, storage };
+    }
     const recorder = new BrowserWindow({
       show: false,
       webPreferences: { nodeIntegration: true, contextIsolation: false, sandbox: false, backgroundThrottling: false },
@@ -193,20 +206,20 @@ app.whenReady().then(async () => {
       win.webContents.setFrameRate(CONFIG.fps);
       for (const clip of CONFIG.clips.filter((c) => CLIPS && (!ONLY || ONLY.includes(c.id)))) {
         try {
-          await recordClip(win, recorder, base, lang, clip, outDir);
+          await recordClip(win, recorder, sites[clip.subject ?? 'physics'], lang, clip, outDir);
         } catch (e) {
           failures++;
           log('FAILED', lang, clip.id, e.stack);
         }
       }
       win.destroy();
-      if (SCREENS && !ONLY) await screenshots(base, lang, outDir);
+      if (SCREENS && !ONLY) await screenshots(sites, lang, outDir);
     }
     log('DONE');
   } catch (e) {
     failures++;
     log('ERROR', e.stack);
   }
-  server.close();
+  servers.forEach((server) => server.close());
   app.exit(failures ? 1 : 0);
 });

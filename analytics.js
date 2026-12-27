@@ -37,12 +37,22 @@
     const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
     if (!link) return;
     const url = new URL(link.href, location.href);
+    const subject = /^(physics|biology)\.dwall-e\.ge$/.exec(url.hostname)?.[1];
+    if (subject) {
+      capture('subject_opened', {
+        subject,
+        path: url.pathname,
+        source: link.closest('.topbar') ? 'header' : (link.closest('section, dialog, footer')?.id || 'footer'),
+        language: document.documentElement.lang,
+      });
+      return;
+    }
     if (url.hostname !== 'github.com' || !url.pathname.includes('/releases/latest/download/')) return;
     const file = url.pathname.split('/').pop();
     capture('download_clicked', {
       file,
       platform: file.endsWith('.exe') ? 'Windows' : file.endsWith('.dmg') ? 'macOS' : 'Linux',
-      source: link.closest('.hero') ? 'hero' : 'download_section',
+      source: 'download_section',
       language: document.documentElement.lang,
     });
   });

@@ -1,5 +1,5 @@
 {
-  "comment": "Simulations filmed for the landing page, from the dwall-e production build in full-screen view. actions: clickText = press the button with that text; select = choose that option value in a <select>; start = press Start (for simulations that wait for it).",
+  "comment": "Simulations filmed for the landing page, from the dwall-e production build in full-screen view. actions: clickText = press the button with that text; select = choose that option value in a <select>; start = press Start (for simulations that wait for it). subject = the app the clip comes from (physics when missing); warmup = seconds between Start and the first frame; screens = app screenshots (clicks = buttons to press first, per language).",
   "width": 1280,
   "fps": 30,
   "bitrate": 2500000,
@@ -20,6 +20,13 @@
     {"id":"atom-model","seconds":8,"actions":[{"start":true}],"requireMotion":true},
     {"id":"lunar-mission","seconds":10,"actions":[{"start":true}],"requireMotion":true},
     {"id":"standing-waves","seconds":7,"actions":[{"start":true}],"requireMotion":true},
-    {"id":"quantum-black-hole","seconds":10,"actions":[{"start":true}],"requireMotion":true}
+    {"id":"quantum-black-hole","seconds":10,"actions":[{"start":true}],"requireMotion":true},
+    {"id":"predator-prey","subject":"biology","seconds":10,"warmup":6,"actions":[{"start":true}],"requireMotion":true}
+  ],
+  "screens": [
+    {"name":"simulation","subject":"physics","route":"/sim/prism","clicks":{"ka":["დაწყება"],"en":["Play"]},"wait":3500},
+    {"name":"biology","subject":"biology","route":"/sim/predator-prey","clicks":{"ka":["დაწყება"],"en":["Play"]},"wait":9000},
+    {"name":"laboratory","subject":"physics","route":"/laboratory","clicks":{"ka":["მზა ცდები","ორი სხეული ჭოჭონაქზე","გაშვება"],"en":["Ready experiments","Two bodies over a pulley","Run"]},"wait":900},
+    {"name":"electronics","subject":"physics","route":"/laboratory/electronics","clicks":{"ka":["მაგალითები","პარალელური ნათურები"],"en":["Examples","Bulbs in parallel"]}}
   ]
 }

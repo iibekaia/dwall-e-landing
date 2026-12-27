@@ -1,1139 +1,2672 @@
 {
- "generated": "2026-11-20",
- "count": 81,
- "ready": 81,
- "categories": [
+ "generated": "2026-12-27",
+ "subjects": [
   {
-   "id": "mechanics",
-   "name": {
-    "ka": "მექანიკა",
-    "en": "Mechanics"
-   },
-   "topics": [
+   "id": "physics",
+   "count": 81,
+   "ready": 81,
+   "categories": [
     {
-     "id": "uniform-motion",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "თანაბარი მოძრაობა",
-      "en": "Uniform Motion"
+     "id": "mechanics",
+     "name": {
+      "ka": "მექანიკა",
+      "en": "Mechanics"
      },
-     "summary": {
-      "ka": "მუდმივი სიჩქარით მოძრავი ველოსიპედები: ტოლ დროში — ტოლი მანძილი. იპოვე სიჩქარე, მანძილი და დრო და შეაჯიბრე ორი ველოსიპედი.",
-      "en": "Bicycles at constant speed: equal distances in equal times. Find speed, distance and time, and race two bicycles."
-     }
+     "topics": [
+      {
+       "id": "uniform-motion",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "თანაბარი მოძრაობა",
+        "en": "Uniform Motion"
+       },
+       "summary": {
+        "ka": "მუდმივი სიჩქარით მოძრავი ველოსიპედები: ტოლ დროში — ტოლი მანძილი. იპოვე სიჩქარე, მანძილი და დრო და შეაჯიბრე ორი ველოსიპედი.",
+        "en": "Bicycles at constant speed: equal distances in equal times. Find speed, distance and time, and race two bicycles."
+       }
+      },
+      {
+       "id": "accelerated-motion",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "თანაბარაჩქარებული მოძრაობა",
+        "en": "Accelerated Motion"
+       },
+       "summary": {
+        "ka": "აჩქარება და დამუხრუჭება მუდმივი აჩქარებით. დააკვირდი, როგორ იზრდება შუალედები, და იპოვე გაჩერების მანძილი.",
+        "en": "Speed up and brake with constant acceleration. Watch the gaps grow and find the stopping distance."
+       }
+      },
+      {
+       "id": "free-fall",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "თავისუფალი ვარდნა და ვერტიკალური სროლა",
+        "en": "Free Fall & Vertical Throw"
+       },
+       "summary": {
+        "ka": "ჩამოგდება, მაღლა და დაბლა სროლა: ყველაფერი ყოველ წამში g-ით აჩქარდება. ჩამოაგდე ბუმბულიც — ჰაერით და ჰაერის გარეშე.",
+        "en": "Drop, throw up and throw down: everything speeds up by g every second. Drop a feather alongside, with and without air."
+       }
+      },
+      {
+       "id": "projectile-motion",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ჰორიზონტისადმი კუთხით ნასროლი სხეული",
+        "en": "Projectile Motion"
+       },
+       "summary": {
+        "ka": "ისროლე ბურთი ზარბაზნიდან და აღმოაჩინე, როგორ ცვლის სიჩქარე, კუთხე და სიმძიმის ძალა მის ტრაექტორიას.",
+        "en": "Launch a ball from a cannon and discover how speed, angle and gravity shape its path."
+       }
+      },
+      {
+       "id": "circular-motion",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "წრიული მოძრაობა",
+        "en": "Circular Motion"
+       },
+       "summary": {
+        "ka": "შეისწავლე, როგორ განსაზღვრავს სიჩქარე და რადიუსი წრეზე მოძრავი სხეულის პერიოდს, ცენტრისკენულ აჩქარებასა და ძალას.",
+        "en": "Explore how speed and radius determine the period, inward acceleration and force of an object moving in a circle."
+       }
+      },
+      {
+       "id": "newtons-first-law",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ნიუტონის პირველი კანონი: ინერცია",
+        "en": "Newton’s First Law: Inertia"
+       },
+       "summary": {
+        "ka": "ახტი მოძრავ ავტობუსში: რატომ ეშვები იმავე ადგილას? აღმოაჩინე ინერცია და ნახე ერთი და იგივე ახტომა ავტობუსიდან და ქუჩიდან.",
+        "en": "Jump in a moving bus: why do you land on the same spot? Discover inertia and see the same jump from the bus and from the street."
+       }
+      },
+      {
+       "id": "newtons-second-law",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ნიუტონის მეორე კანონი",
+        "en": "Newton's Second Law"
+       },
+       "summary": {
+        "ka": "ნახე, როგორ განსაზღვრავს სხეულზე მოქმედი ტოლქმედი ძალა და მისი მასა აჩქარებას: მეტი ძალა მეტ აჩქარებას, მეტი მასა კი ნაკლებს იწვევს.",
+        "en": "See how the net force and an object's mass determine its acceleration: more force means more acceleration, while more mass means less."
+       }
+      },
+      {
+       "id": "newtons-third-law",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ნიუტონის მესამე კანონი: ქმედება და უკუქმედება",
+        "en": "Newton’s Third Law: Action and Reaction"
+       },
+       "summary": {
+        "ka": "გაისროლე ბურთი წინ და დააკვირდი ზარბაზნის უკუცემას. შეადარე ტოლი ძალები, განსხვავებული აჩქარებები და ჰორიზონტალური იმპულსი.",
+        "en": "Fire a ball forwards and watch the cannon recoil. Compare equal forces, different accelerations and horizontal momentum."
+       }
+      },
+      {
+       "id": "gravitation",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "მსოფლიო მიზიდულობა და წონა",
+        "en": "Universal Gravitation & Weight"
+       },
+       "summary": {
+        "ka": "ყველა მასის მქონე სხეული იზიდავს ერთმანეთს. გაარკვიე, როგორ მოქმედებს მიზიდულობაზე მასა და მანძილი, და რით განსხვავდება წონა მასისგან.",
+        "en": "Every mass attracts every other mass. Explore how distance and mass affect gravity, and how weight differs from mass."
+       }
+      },
+      {
+       "id": "inclined-plane",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "დახრილი სიბრტყე და ხახუნი",
+        "en": "Inclined Plane & Friction"
+       },
+       "summary": {
+        "ka": "შეისწავლე, როგორ მოქმედებს დახრის კუთხე და ხახუნი სხეულზე მოქმედ ძალებსა და მის სრიალზე.",
+        "en": "Explore how a ramp's angle and friction affect the forces on a body and how easily it slides."
+       }
+      },
+      {
+       "id": "work-power",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "მუშაობა და სიმძლავრე",
+        "en": "Work & Power"
+       },
+       "summary": {
+        "ka": "გასწიე ყუთი და აწიე ტვირთი: ნახე, როდის ასრულებს ძალა მუშაობას, სად მიდის ის და რატომ განსხვავდება ამწე ადამიანისგან მხოლოდ სიმძლავრით.",
+        "en": "Pull a crate and lift loads: see when a force does work, where the work goes, and why a crane only differs from a person in power."
+       }
+      },
+      {
+       "id": "energy-conservation",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ენერგიის მუდმივობის კანონი",
+        "en": "Energy Conservation"
+       },
+       "summary": {
+        "ka": "დააკვირდი, როგორ გარდაიქმნება ენერგია ერთი სახიდან მეორეში. ჩაკეტილ სისტემაში ჯამური ენერგია უცვლელია, ხოლო ხახუნი მექანიკურ ენერგიას სითბოდ გარდაქმნის.",
+        "en": "Follow energy as it changes between forms. In an isolated system, the total stays constant; friction turns some mechanical energy into heat."
+       }
+      },
+      {
+       "id": "collisions",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "დრეკადი და არადრეკადი დაჯახება",
+        "en": "Elastic & Inelastic Collisions"
+       },
+       "summary": {
+        "ka": "დააჯახე ორი სხეული, შეადარე იმპულსი და ენერგია, შემდეგ კი კედლებს შორის დაჯახება გაიმეორე.",
+        "en": "Collide two bodies, compare momentum and energy, and repeat the collision between walls."
+       }
+      },
+      {
+       "id": "newtons-cradle",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ნიუტონის აკვანი",
+        "en": "Newton’s Cradle"
+       },
+       "summary": {
+        "ka": "გაუშვი ერთი ან ორი ბურთულა და დააკვირდი მოძრაობის გადაცემას ხუთ ბურთულაში. შეადარე იმპულსი, ენერგია და რხევის დრო.",
+        "en": "Release one or two balls and watch motion pass through a row of five. Compare momentum, energy and swing timing."
+       }
+      },
+      {
+       "id": "seesaw",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ბერკეტი და ძალის მომენტი",
+        "en": "Seesaw: Levers & Torque"
+       },
+       "summary": {
+        "ka": "გააწონასწორე ორი ბავშვი ორმხრივ საქანელაზე და აღმოაჩინე, როგორ ქმნის წონა და საყრდენამდე მანძილი ძალის მომენტს.",
+        "en": "Balance two children on a seesaw and discover how weight and distance from the pivot create torque."
+       }
+      },
+      {
+       "id": "center-of-mass",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "მასათა ცენტრი და მდგრადობა",
+        "en": "Center of Mass & Stability"
+       },
+       "summary": {
+        "ka": "გადაადგილე მასები საყრდენზე და ნახე, როგორ განსაზღვრავს მათი საერთო მასათა ცენტრი წონასწორობასა და გადაბრუნებას.",
+        "en": "Move masses on a support and see how their combined centre of mass determines balance and tipping."
+       }
+      },
+      {
+       "id": "pulleys",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ჭოჭონაქები",
+        "en": "Pulleys"
+       },
+       "summary": {
+        "ka": "აწიე მძიმე ტვირთი უძრავი და მოძრავი ჭოჭონაქებით და ნახე, რატომ ნიშნავს ნაკლები ძალა მეტი თოკის გამოწევას.",
+        "en": "Lift a heavy load with fixed and movable pulleys and see why less force means more rope to pull."
+       }
+      },
+      {
+       "id": "pressure",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "წნევა",
+        "en": "Pressure"
+       },
+       "summary": {
+        "ka": "დადექი თოვლზე ჩექმებით, თხილამურებით ან მაღალი ქუსლით და ნახე, როგორ ცვლის ფართობი წნევას; შემდეგ ზონდი წყალში, ზეთში ან ვერცხლისწყალში ჩაუშვი და დააკვირდი, როგორ იზრდება წნევა სიღრმესთან ერთად.",
+        "en": "Stand on snow in boots, on skis or in high heels and see how the area changes the pressure; then lower a probe into water, oil or mercury and watch the pressure grow with depth."
+       }
+      },
+      {
+       "id": "pascal-law",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "პასკალის კანონი და ჰიდრავლიკური წნეხი",
+        "en": "Pascal’s Law & Hydraulic Press"
+       },
+       "summary": {
+        "ka": "დატუმბე ჰიდრავლიკური დომკრატი და მცირე ძალით მანქანა ან სპილოც კი ასწიე: ორივე დგუშის ქვეშ წნევა ერთნაირია, ხოლო რასაც ძალაში იგებ, მანძილში აგებ.",
+        "en": "Pump a hydraulic jack and lift a car or even an elephant with a small force: the pressure is the same under both pistons, and what you win in force you lose in distance."
+       }
+      },
+      {
+       "id": "buoyancy",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "არქიმედეს კანონი: ცურვა და ჩაძირვა",
+        "en": "Archimedes’ Principle: Floating & Sinking"
+       },
+       "summary": {
+        "ka": "ჩააგდე კორპი, ხე, ყინული ან რკინა წყალში, ზღვის წყალში ან ვერცხლისწყალში. ნახე, რა ცურავს, რა სიღრმეზე და აწონე ის წყალში.",
+        "en": "Drop cork, wood, ice or iron into water, sea water or mercury. Watch what floats, how deep it sits, and weigh it under water."
+       }
+      },
+      {
+       "id": "fluid-flow",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "სითხის დინება და ბერნულის კანონი",
+        "en": "Fluid flow and Bernoulli’s principle"
+       },
+       "summary": {
+        "ka": "მილის განივკვეთის, დინების სიჩქარისა და წნევის ურთიერთკავშირი.",
+        "en": "The relationship between pipe cross-section, flow speed and pressure."
+       }
+      },
+      {
+       "id": "spring",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ზამბარა და ჰუკის კანონი",
+        "en": "Springs & Hooke's Law"
+       },
+       "summary": {
+        "ka": "გამოიკვლიე, როგორ განსაზღვრავს მასა და ზამბარის სიხისტე აღდგენით ძალასა და რხევის პერიოდს.",
+        "en": "Explore how mass and spring stiffness determine restoring force, oscillation and period."
+       }
+      },
+      {
+       "id": "pendulum",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ქანქარა",
+        "en": "Pendulum"
+       },
+       "summary": {
+        "ka": "ძაფზე ჩამოკიდებული ტვირთის რხევა. გაარკვიე, რაზეა დამოკიდებული რხევის პერიოდი და რაზე — არა.",
+        "en": "Swing a weight on a string. Find what the period depends on — and what it does not."
+       }
+      },
+      {
+       "id": "forced-oscillations",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "იძულებითი რხევები და რეზონანსი",
+        "en": "Forced oscillations and resonance"
+       },
+       "summary": {
+        "ka": "გარე ძალის სიხშირისა და ჩაქრობის გავლენა რხევის ამპლიტუდაზე.",
+        "en": "How driving frequency and damping affect oscillation amplitude."
+       }
+      },
+      {
+       "id": "foucault-pendulum",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ფუკოს ქანქარა",
+        "en": "Foucault Pendulum"
+       },
+       "summary": {
+        "ka": "დაინახე, როგორ ბრუნავს ქანქარის ქვეშ დედამიწა. შემდეგ კი ქანქარას ქვიშაზე ახატვინე: ხაზები, ელიფსები და როზეტები.",
+        "en": "Watch the Earth turn underneath a swinging pendulum. Then let it draw in sand: lines, ellipses and rosettes."
+       }
+      }
+     ]
     },
     {
-     "id": "accelerated-motion",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "თანაბარაჩქარებული მოძრაობა",
-      "en": "Accelerated Motion"
+     "id": "thermodynamics",
+     "name": {
+      "ka": "თერმოდინამიკა",
+      "en": "Thermodynamics"
      },
-     "summary": {
-      "ka": "აჩქარება და დამუხრუჭება მუდმივი აჩქარებით. დააკვირდი, როგორ იზრდება შუალედები, და იპოვე გაჩერების მანძილი.",
-      "en": "Speed up and brake with constant acceleration. Watch the gaps grow and find the stopping distance."
-     }
+     "topics": [
+      {
+       "id": "thermal-expansion",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "სითბური გაფართოება",
+        "en": "Thermal Expansion"
+       },
+       "summary": {
+        "ka": "გააცხელე და გააგრილე ბურთი და რგოლი 3D-ში: ნახე, რატომ ვერ გადის ცხელი ბურთი და როგორ ეხმარება რგოლის გათბობა.",
+        "en": "Heat and cool a ball and ring in 3D: discover why a hot ball gets stuck and why heating the ring opens the way."
+       }
+      },
+      {
+       "id": "heat-transfer",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "სითბოს გადაცემა",
+        "en": "Heat Transfer"
+       },
+       "summary": {
+        "ka": "დააკვირდი, როგორ კარგავს ცხელი სასმელი სითბოს ჭიქის კედელში თბოგამტარობით, ჰაერში კონვექციით და გამოსხივებით, და შეცვალე კედელი, ზედაპირი და ჰაერის დენა, რომ ცხელი შეინარჩუნო ან სწრაფად გააცივო.",
+        "en": "Watch a hot drink lose heat by conduction through the cup, by convection to the air and by radiation, and change the wall, the surface and the airflow to keep it warm or cool it fast."
+       }
+      },
+      {
+       "id": "phase-changes",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "დნობა, დუღილი და აგრეგატული გარდაქმნები",
+        "en": "Melting, Boiling & Phase Changes"
+       },
+       "summary": {
+        "ka": "ათბე ყინული, სანამ გადნება, ადუღდება და ორთქლად იქცევა. დააკვირდი, როგორ ჩერდება ტემპერატურა პლატოებზე და როგორ იცვლის ნაწილაკები მოძრაობას.",
+        "en": "Heat ice until it melts, boils and turns to steam. Watch the temperature stop on the plateaus, and the particles change their dance."
+       }
+      },
+      {
+       "id": "gas-laws",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "აირის კანონები",
+        "en": "Gas Laws"
+       },
+       "summary": {
+        "ka": "ცილინდრში მოთავსებული აირი შეკუმშე, გააცხელე ან გააცივე და დააკვირდი, როგორ იცვლება ერთად მისი წნევა, მოცულობა და ტემპერატურა — ბოილ-მარიოტის, შარლისა და გეი-ლუსაკის კანონები და იდეალური აირის კანონი pV = nRT.",
+        "en": "Squeeze, heat or cool a gas in a cylinder and watch its pressure, volume and temperature change together — the laws of Boyle, Charles and Gay-Lussac and the ideal gas law pV = nRT."
+       }
+      },
+      {
+       "id": "first-law-thermodynamics",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "თერმოდინამიკის პირველი კანონი",
+        "en": "First law of thermodynamics"
+       },
+       "summary": {
+        "ka": "სითბო, მუშაობა და აირის შინაგანი ენერგიის ცვლილება დგუშიან ცილინდრში.",
+        "en": "Heat, work and changes in gas internal energy in a piston cylinder."
+       }
+      },
+      {
+       "id": "heat-engine",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "სითბური ძრავა",
+        "en": "Heat engines"
+       },
+       "summary": {
+        "ka": "ტემპერატურების გავლენა სითბური ძრავის მუშაობასა და მარგი ქმედების კოეფიციენტზე.",
+        "en": "How reservoir temperatures affect work output and thermal efficiency."
+       }
+      }
+     ]
     },
     {
-     "id": "free-fall",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "თავისუფალი ვარდნა და ვერტიკალური სროლა",
-      "en": "Free Fall & Vertical Throw"
+     "id": "electricity",
+     "name": {
+      "ka": "ელექტრობა",
+      "en": "Electricity"
      },
-     "summary": {
-      "ka": "ჩამოგდება, მაღლა და დაბლა სროლა: ყველაფერი ყოველ წამში g-ით აჩქარდება. ჩამოაგდე ბუმბულიც — ჰაერით და ჰაერის გარეშე.",
-      "en": "Drop, throw up and throw down: everything speeds up by g every second. Drop a feather alongside, with and without air."
-     }
+     "topics": [
+      {
+       "id": "electric-charge",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ელექტრული მუხტი: მიზიდვა და განზიდვა",
+        "en": "Electric Charge: Attraction & Repulsion"
+       },
+       "summary": {
+        "ka": "გაიგე, რატომ მიიზიდება ან განიზიდება მუხტები, როგორ იმუხტება სხეული და რატომ იზიდავს დამუხტული სახაზავი ნეიტრალურ ქაღალდს.",
+        "en": "Learn why charges attract or repel, how objects become charged, and why a charged ruler attracts neutral paper."
+       }
+      },
+      {
+       "id": "coulomb-law",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "კულონის კანონი",
+        "en": "Coulomb's Law"
+       },
+       "summary": {
+        "ka": "გადაადგილე საცდელი მუხტი სახაზავზე, შეცვალე მუხტები და გარემო და ნახე, როგორ მიჰყვება ძალა F = k·q₁·q₂ / r² კანონს — და როგორ იკრიბება რამდენიმე მუხტის ძალები.",
+        "en": "Slide a test charge along a ruler, change the charges and the medium, and watch how the force follows F = k·q₁·q₂ / r² — and how several charges add up."
+       }
+      },
+      {
+       "id": "electric-field",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ელექტრული ველი",
+        "en": "Electric Field"
+       },
+       "summary": {
+        "ka": "ნახე მუხტების უხილავი ველი წირებითა და ისრებით, საცდელი მუხტი ნებისმიერ ადგილას დააჩერე ძალის გასაზომად ან გაუშვი და უყურე, როგორ დაფრინავს დიპოლის, წყვილისა და კონდენსატორის ფირფიტების ველში.",
+        "en": "See the invisible field of charges as lines and arrows, hold a test charge anywhere to measure the force, or release it and watch it fly through dipoles, pairs and capacitor plates."
+       }
+      },
+      {
+       "id": "capacitor",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "კონდენსატორი და ტევადობა",
+        "en": "Capacitors and capacitance"
+       },
+       "summary": {
+        "ka": "ფირფიტების ზომის, დაშორებისა და დიელექტრიკის გავლენა ტევადობასა და დაგროვილ ენერგიაზე.",
+        "en": "How plate size, separation and dielectric affect capacitance and stored energy."
+       }
+      },
+      {
+       "id": "ohms-law",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ძაბვა, დენი და წინაღობა",
+        "en": "Voltage, Current & Resistance"
+       },
+       "summary": {
+        "ka": "შეცვალე ძაბვა და წინაღობა და დააკვირდი, როგორ მიჰყვება დენი ომის კანონს; შემდეგ შეადარე რეზისტორი, სადენი, ნათურა და LED მათ I–U გრაფიკებზე.",
+        "en": "Change the voltage and the resistance and watch the current follow Ohm's law; then compare a resistor, a wire, a light bulb and an LED on their I–U graphs."
+       }
+      },
+      {
+       "id": "circuits",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "მიმდევრობითი და პარალელური წრედები",
+        "en": "Series & Parallel Circuits"
+       },
+       "summary": {
+        "ka": "შეაერთე სამი ნათურა მიმდევრობით, პარალელურად ან შერეულად. დააკვირდი დენს, შეადარე სიკაშკაშე და ამოხრახნე ნათურა, რომ ნახო, რა მოხდება.",
+        "en": "Wire three bulbs in series, in parallel or mixed. Watch the current flow, compare brightness, and unscrew a bulb to see what happens."
+       }
+      },
+      {
+       "id": "electric-power",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ელექტრული სიმძლავრე და ენერგია",
+        "en": "Electric Power & Energy"
+       },
+       "summary": {
+        "ka": "ჩართე და გამორთე საყოფაცხოვრებო მოწყობილობები და უყურე, როგორ აჯამებს მრიცხველი ენერგიას: სიმძლავრე, დენი, კილოვატ-საათები, ქვითარი, ჩაიდნის ადუღება და ამომრთველის გამოთიშვა.",
+        "en": "Switch home appliances on and off and watch the meter add up the energy: power, current, kilowatt-hours, the bill, the kettle boiling and the breaker tripping."
+       }
+      }
+     ]
     },
     {
-     "id": "projectile-motion",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ჰორიზონტისადმი კუთხით ნასროლი სხეული",
-      "en": "Projectile Motion"
+     "id": "magnetism",
+     "name": {
+      "ka": "მაგნეტიზმი",
+      "en": "Magnetism"
      },
-     "summary": {
-      "ka": "ისროლე ბურთი ზარბაზნიდან და აღმოაჩინე, როგორ ცვლის სიჩქარე, კუთხე და სიმძიმის ძალა მის ტრაექტორიას.",
-      "en": "Launch a ball from a cannon and discover how speed, angle and gravity shape its path."
-     }
+     "topics": [
+      {
+       "id": "magnetic-field",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "მაგნიტური ველი",
+        "en": "Magnetic Fields"
+       },
+       "summary": {
+        "ka": "გამოიკვლიე ღეროვანი მაგნიტის ველი და დააკვირდი კომპასის ისრის გასწორებას.",
+        "en": "Explore a bar magnet's field and watch a compass align with it."
+       }
+      },
+      {
+       "id": "lorentz-force",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ლორენცის ძალა",
+        "en": "Lorentz force"
+       },
+       "summary": {
+        "ka": "დამუხტული ნაწილაკის მოძრაობა მაგნიტურ ველში და მუხტის ნიშნის გავლენა ტრაექტორიაზე.",
+        "en": "Motion of a charged particle in a magnetic field and the effect of charge sign on its path."
+       }
+      },
+      {
+       "id": "electromagnet",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ელექტრომაგნიტები",
+        "en": "Electromagnets"
+       },
+       "summary": {
+        "ka": "შეცვალე ხვიის დენი, ხვიათა რაოდენობა და გულარი; გამოიკვლიე მართვადი მაგნიტური ველი.",
+        "en": "Wind a coil and vary its current, turns and core to explore a controllable magnetic field."
+       }
+      },
+      {
+       "id": "electric-motor",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ელექტროძრავა",
+        "en": "Electric Motor"
+       },
+       "summary": {
+        "ka": "გაატარე დენი კოჭაში ორ მაგნიტს შორის და უყურე, როგორ ბრუნავს: ნახე ძალები, კოლექტორი, რომელიც ბრუნვას არ აჩერებს, და სად მიდის ენერგია.",
+        "en": "Send a current through a coil between two magnets and watch it spin: see the forces, the commutator that keeps it turning, and where the energy goes."
+       }
+      },
+      {
+       "id": "induction",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ელექტრომაგნიტური ინდუქცია",
+        "en": "Electromagnetic Induction"
+       },
+       "summary": {
+        "ka": "მაგნიტი კოჭაში შეაცურე და გალვანომეტრს დააკვირდი: აღმოაჩინე, რომ დენს მხოლოდ ცვლილება ქმნის, და ნახე, როგორ ეწინააღმდეგება კოჭა (ლენცის წესი).",
+        "en": "Push a magnet into a coil and watch the galvanometer: discover that only a change makes a current, and see how the coil fights back (Lenz’s law)."
+       }
+      },
+      {
+       "id": "transformer",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ტრანსფორმატორი",
+        "en": "Transformer"
+       },
+       "summary": {
+        "ka": "შეცვალე ცვლადი ძაბვა ხვიების შეფარდების შეცვლით. გამოიკვლიე, როგორ გადასცემს ტრანსფორმატორი ენერგიას, რატომ არ მუშაობს მუდმივ დენზე და როგორ გადასცემს ელექტროქსელი დენს ეფექტიანად.",
+        "en": "Change AC voltage by changing the turns ratio. Explore how transformers transfer energy, why DC does not work, and how the power grid sends electricity efficiently."
+       }
+      }
+     ]
     },
     {
-     "id": "circular-motion",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "წრიული მოძრაობა",
-      "en": "Circular Motion"
+     "id": "waves",
+     "name": {
+      "ka": "ტალღები და ბგერა",
+      "en": "Waves & Sound"
      },
-     "summary": {
-      "ka": "შეისწავლე, როგორ განსაზღვრავს სიჩქარე და რადიუსი წრეზე მოძრავი სხეულის პერიოდს, ცენტრისკენულ აჩქარებასა და ძალას.",
-      "en": "Explore how speed and radius determine the period, inward acceleration and force of an object moving in a circle."
-     }
+     "topics": [
+      {
+       "id": "transverse-waves",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ტალღები: სიხშირე და ტალღის სიგრძე",
+        "en": "Waves: Frequency & Wavelength"
+       },
+       "summary": {
+        "ka": "შეცვალე სიხშირე, ამპლიტუდა და სიჩქარე; დააკვირდი ტალღის გავრცელებას და მისი სიგრძის ცვლილებას.",
+        "en": "Change frequency, amplitude and speed to see how a transverse wave travels and how its wavelength changes."
+       }
+      },
+      {
+       "id": "longitudinal-waves",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "გრძივი ტალღები",
+        "en": "Longitudinal Waves"
+       },
+       "summary": {
+        "ka": "დააკვირდი, როგორ აწვებიან და ექაჩებიან ნაწილაკები მეზობლებს ტალღის მიმართულებით: შეკუმშვები და გაიშვიათებები ზამბარის გასწვრივ მოძრაობს — ზუსტად ისე, როგორც ბგერა ჰაერში.",
+        "en": "Watch particles push and pull their neighbours along the direction of the wave: compressions and rarefactions travel along a spring — just like sound travels through air."
+       }
+      },
+      {
+       "id": "sound",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ბგერა და ტონის სიმაღლე",
+        "en": "Sound & Pitch"
+       },
+       "summary": {
+        "ka": "შეცვალე ტონის სიხშირე და სიძლიერე და დააკვირდი, როგორ ვრცელდება მისი შეკუმშვები ჰაერში, წყალში ან ფოლადში — შემდეგ ჩართე ხმა და მოისმინე ტონის სიმაღლე.",
+        "en": "Change the frequency and the loudness of a tone and watch its compressions travel through air, water or steel — then switch on the sound and hear the pitch."
+       }
+      },
+      {
+       "id": "interference",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ინტერფერენცია",
+        "en": "Interference"
+       },
+       "summary": {
+        "ka": "შეცვალე ორი გავრცელებადი ტალღის ფაზა და ამპლიტუდები და გამოიკვლიე, როგორ აძლიერებენ ან აქრობენ ისინი ერთმანეთს.",
+        "en": "Change the phase and amplitudes of two travelling waves to explore how they reinforce or cancel one another."
+       }
+      },
+      {
+       "id": "standing-waves",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "მდგარი ტალღები",
+        "en": "Standing Waves"
+       },
+       "summary": {
+        "ka": "აირჩიე ჰარმონიკა და დააკვირდი ორივე ბოლოთი დამაგრებულ თოკზე წარმოქმნილ კვანძებსა და მუცლებს; შეცვალე სიგრძე და ტალღის სიჩქარე და გამოიკვლიე რეზონანსი.",
+        "en": "Choose a harmonic and watch nodes and antinodes form on a string fixed at both ends; change its length and wave speed to explore resonance."
+       }
+      },
+      {
+       "id": "doppler",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "დოპლერის ეფექტი",
+        "en": "Doppler Effect"
+       },
+       "summary": {
+        "ka": "დააკვირდი, როგორ იკუმშება ან იწელება ბგერის ტალღის ფრონტები წყაროსა და დამკვირვებლის მოძრაობისას. შეადარე გამოცემული და მოსმენილი სიხშირეები.",
+        "en": "Watch sound wavefronts bunch up or spread out as a source and listener move. Compare emitted and heard frequencies."
+       }
+      }
+     ]
     },
     {
-     "id": "newtons-first-law",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ნიუტონის პირველი კანონი: ინერცია",
-      "en": "Newton’s First Law: Inertia"
+     "id": "optics",
+     "name": {
+      "ka": "ოპტიკა",
+      "en": "Optics"
      },
-     "summary": {
-      "ka": "ახტი მოძრავ ავტობუსში: რატომ ეშვები იმავე ადგილას? აღმოაჩინე ინერცია და ნახე ერთი და იგივე ახტომა ავტობუსიდან და ქუჩიდან.",
-      "en": "Jump in a moving bus: why do you land on the same spot? Discover inertia and see the same jump from the bus and from the street."
-     }
+     "topics": [
+      {
+       "id": "reflection",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "არეკვლა",
+        "en": "Reflection"
+       },
+       "summary": {
+        "ka": "მიმართე სხივი ბრტყელი სარკისკენ, შეადარე კუთხეები და აღმოაჩინე არეკვლის კანონი.",
+        "en": "Aim a ray at a plane mirror, compare the angles and discover the law of reflection."
+       }
+      },
+      {
+       "id": "mirrors",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "სფერული სარკეები",
+        "en": "Curved Mirrors"
+       },
+       "summary": {
+        "ka": "გამოიკვლიე ჩაზნექილი და ამოზნექილი სარკეები, მიჰყევი არეკლილ სხივებს და ააგე ნამდვილი ან წარმოსახვითი გამოსახულება.",
+        "en": "Explore concave and convex mirrors, trace reflected rays and build real or virtual images."
+       }
+      },
+      {
+       "id": "refraction",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "გარდატეხა და სნელის კანონი",
+        "en": "Refraction & Snell's Law"
+       },
+       "summary": {
+        "ka": "შეცვალე გარემოები და დაცემის კუთხე, მიჰყევი გარდატეხილ სხივს და შეამოწმე სნელის კანონი.",
+        "en": "Change the media and angle, follow the refracted ray and test Snell’s law."
+       }
+      },
+      {
+       "id": "total-internal-reflection",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "სრული შინაგანი არეკვლა",
+        "en": "Total Internal Reflection"
+       },
+       "summary": {
+        "ka": "იპოვე ზღვრული კუთხე და დააკვირდი სინათლის პირველ გარემოში დაბრუნებას.",
+        "en": "Find the critical angle and watch light return into the first medium."
+       }
+      },
+      {
+       "id": "lenses",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ლინზები",
+        "en": "Lenses"
+       },
+       "summary": {
+        "ka": "გადაადგილე საგანი შემკრები და გამბნევი ლინზების გარშემო და სხივებს მიჰყევი, რათა გაარკვიო, როგორ ცვლის ფოკუსური მანძილი გამოსახულების მდებარეობას, ზომასა და მიმართულებას.",
+        "en": "Move an object around converging and diverging lenses and follow the rays to discover how focal length changes image position, size and orientation."
+       }
+      },
+      {
+       "id": "prism",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "პრიზმა და დისპერსია",
+        "en": "Prisms & Dispersion"
+       },
+       "summary": {
+        "ka": "გაატარე თეთრი სინათლე პრიზმაში და ნახე, როგორ იშლება ცისარტყელად: შეცვალე ნივთიერება, კუთხე და პრიზმა და გაიგე, რატომ გადაიხრება იისფერი წითელზე მეტად.",
+        "en": "Send white light through a prism and watch it fan out into a rainbow: change the material, the angle and the prism to see why violet bends more than red."
+       }
+      },
+      {
+       "id": "double-slit",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ორმაგი ჭრილის ექსპერიმენტი",
+        "en": "Double-Slit Experiment"
+       },
+       "summary": {
+        "ka": "გაატარე სინათლე ორ ჭრილში და გამოიკვლიე ნათელი და ბნელი ინტერფერენციული ზოლები.",
+        "en": "Send light through two slits and explore the bright and dark interference fringes."
+       }
+      }
+     ]
     },
     {
-     "id": "newtons-second-law",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ნიუტონის მეორე კანონი",
-      "en": "Newton's Second Law"
+     "id": "space",
+     "name": {
+      "ka": "კოსმოსი",
+      "en": "Space"
      },
-     "summary": {
-      "ka": "ნახე, როგორ განსაზღვრავს სხეულზე მოქმედი ტოლქმედი ძალა და მისი მასა აჩქარებას: მეტი ძალა მეტ აჩქარებას, მეტი მასა კი ნაკლებს იწვევს.",
-      "en": "See how the net force and an object's mass determine its acceleration: more force means more acceleration, while more mass means less."
-     }
+     "topics": [
+      {
+       "id": "solar-system",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "მზის სისტემა",
+        "en": "Solar System"
+       },
+       "summary": {
+        "ka": "გაეცანი მზესა და რვა პლანეტას 3D-ში, მათ რეალურ ორბიტებზე — დღევანდელი მდებარეობიდან.",
+        "en": "Explore the Sun and the eight planets in 3D on their real orbits — starting from where they are today."
+       }
+      },
+      {
+       "id": "moon-phases",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "მთვარის ფაზები",
+        "en": "Moon Phases"
+       },
+       "summary": {
+        "ka": "გაუშვი მთვარე დედამიწის გარშემო და ნახე, რატომ იზრდება და კლებულობს: მზე ყოველთვის ერთ ნახევარს ანათებს, ჩვენ კი ამ ნახევარს სხვადასხვა მხრიდან ვხედავთ. გაიგე, რა ორი სახის თვე არსებობს და რატომაა დაბნელება იშვიათი.",
+        "en": "Send the Moon round the Earth and see why it waxes and wanes: the Sun always lights one half, and we see that half from a changing side. Explore the two kinds of month and why eclipses are rare."
+       }
+      },
+      {
+       "id": "seasons",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "წელიწადის დროები",
+        "en": "Seasons"
+       },
+       "summary": {
+        "ka": "დახარე დედამიწის ღერძი, აირჩიე განედი და თარიღი და დააკვირდი, როგორ იცვლება მზის სიმაღლე, დღის ხანგრძლივობა და წელიწადის დროები, სანამ დედამიწა მზის გარშემო მოძრაობს.",
+        "en": "Tilt the Earth's axis, pick a latitude and a date, and watch the Sun's height, the length of the day and the seasons change as the Earth travels round the Sun."
+       }
+      },
+      {
+       "id": "kepler-laws",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "კეპლერის კანონები",
+        "en": "Kepler’s Laws"
+       },
+       "summary": {
+        "ka": "გააწელე ორბიტა, აირჩიე პლანეტა ან კომეტა და ნახე სამივე კანონი მოქმედებაში: ელიფსი და მისი ფოკუსები, ტოლი ფართობები ტოლ დროში და ორბიტასთან ერთად მზარდი წელიწადი.",
+        "en": "Stretch an orbit, pick a planet or a comet and see the three laws at work: the ellipse and its foci, equal areas in equal times, and the year growing with the orbit."
+       }
+      },
+      {
+       "id": "orbits",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ორბიტები და გაქცევის სიჩქარე",
+        "en": "Orbits & Escape Velocity"
+       },
+       "summary": {
+        "ka": "ნიუტონის ზარბაზანი: გაისროლე სულ უფრო სწრაფად — ჩამოვარდება, პლანეტას შემოუვლის თუ სამუდამოდ გაიქცევა.",
+        "en": "Newton’s cannon: launch faster and faster — fall back, circle the planet or escape for good."
+       }
+      },
+      {
+       "id": "lunar-mission",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ფრენა მთვარეზე",
+        "en": "Flight to the Moon"
+       },
+       "summary": {
+        "ka": "მთვარისკენ გადასვლა, თავისუფალი დაბრუნება და მთვარის ორბიტა: გაიმეორე „არტემიდა II“, „აპოლონ-13“ და „აპოლონ-11“ ან შექმენი შენი ტრაექტორია.",
+        "en": "Translunar injection, free return and lunar orbit: fly Artemis II, Apollo 13 and Apollo 11, or design your own trajectory."
+       }
+      },
+      {
+       "id": "lagrange-points",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ლაგრანჟის წერტილები",
+        "en": "Lagrange Points"
+       },
+       "summary": {
+        "ka": "ხუთი ადგილი, სადაც მიზიდულობა და ბრუნვა აწონასწორებს ერთმანეთს. გაუშვი ნაწილაკები L1–L5-ში: სამი გაიქცევა, ორი კი თავის ტროელებს შეინარჩუნებს.",
+        "en": "Five places where gravity and the turning frame balance. Release particles at L1–L5: watch three drift away and two hold their Trojans."
+       }
+      }
+     ]
     },
     {
-     "id": "newtons-third-law",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ნიუტონის მესამე კანონი: ქმედება და უკუქმედება",
-      "en": "Newton’s Third Law: Action and Reaction"
+     "id": "modern",
+     "name": {
+      "ka": "თანამედროვე ფიზიკა",
+      "en": "Modern Physics"
      },
-     "summary": {
-      "ka": "გაისროლე ბურთი წინ და დააკვირდი ზარბაზნის უკუცემას. შეადარე ტოლი ძალები, განსხვავებული აჩქარებები და ჰორიზონტალური იმპულსი.",
-      "en": "Fire a ball forwards and watch the cannon recoil. Compare equal forces, different accelerations and horizontal momentum."
-     }
+     "topics": [
+      {
+       "id": "rutherford-scattering",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "რეზერფორდის ექსპერიმენტი",
+        "en": "Rutherford’s experiment"
+       },
+       "summary": {
+        "ka": "ალფა-ნაწილაკების გაბნევა და ატომის მცირე, დადებითად დამუხტული ბირთვი.",
+        "en": "Alpha-particle scattering and the atom’s small, positively charged nucleus."
+       }
+      },
+      {
+       "id": "atom-model",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ატომის აგებულება",
+        "en": "Atomic Structure"
+       },
+       "summary": {
+        "ka": "ააწყვე ატომები პროტონებისგან, ნეიტრონებისა და ელექტრონებისგან 3D-ში და აღმოაჩინე ელემენტები, იონები და იზოტოპები.",
+        "en": "Build atoms from protons, neutrons and electrons in 3D and discover elements, ions and isotopes."
+       }
+      },
+      {
+       "id": "radioactivity",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "რადიოაქტიურობა და ნახევარდაშლის პერიოდი",
+        "en": "Radioactivity & Half-Life"
+       },
+       "summary": {
+        "ka": "დააკვირდი, როგორ იშლება არამდგრადი ატომები შემთხვევით, შეადარე რაოდენობა ნახევარდაშლის კანონს და ნახე, რატომ მიჰყვება დიდი ნიმუში გლუვ მრუდს.",
+        "en": "Watch unstable atoms decay by chance, compare the count with the law of half-life and see why large samples follow a smooth curve."
+       }
+      },
+      {
+       "id": "nuclear-fission",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ბირთვული გაყოფა და ჯაჭვური რეაქცია",
+        "en": "Nuclear fission and chain reactions"
+       },
+       "summary": {
+        "ka": "ბირთვის გაყოფა, ნეიტრონების გამრავლება და ჯაჭვური რეაქციის მართვა.",
+        "en": "Nuclear splitting, neutron multiplication and control of a chain reaction."
+       }
+      },
+      {
+       "id": "superfluid-helium",
+       "ready": true,
+       "important": true,
+       "title": {
+        "ka": "ჰელიუმის ზედენადობა: ანდრონიკაშვილის ცდა",
+        "en": "Superfluid Helium: Andronikashvili's Experiment"
+       },
+       "summary": {
+        "ka": "თხევად ჰელიუმში თხელი დისკოების დასტა ჩამოკიდე და დააკვირდი, როგორ ქანაობს ბრუნვითი ქანქარა უფრო სწრაფად 2.17 K-ზე დაბლა: ზედენადი უკან რჩება. პერიოდიდან იპოვე ზედენადი ჰელიუმის წილი.",
+        "en": "Hang a stack of thin discs in liquid helium and watch the torsion pendulum swing faster below 2.17 K: the superfluid is left behind. Find the share of superfluid helium from the period."
+       }
+      },
+      {
+       "id": "relativity",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ფარდობითობის თეორია",
+        "en": "Theory of Relativity"
+       },
+       "summary": {
+        "ka": "შეადარე მოძრავი და უძრავი საათები, დროის შენელება და სიგრძის შეკუმშვა.",
+        "en": "Compare moving and stationary clocks, time dilation and length contraction."
+       }
+      },
+      {
+       "id": "spacetime-curvature",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "სივრცე-დროის გამრუდება",
+        "en": "Spacetime Curvature"
+       },
+       "summary": {
+        "ka": "დაათვალიერე გამრუდების 3D ანალოგია და შეადარე სფერული სხეულების მიზიდულობა.",
+        "en": "Explore a 3D curvature analogy and compare gravity around spherical bodies."
+       }
+      },
+      {
+       "id": "black-hole",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "შავი ხვრელები",
+        "en": "Black Holes"
+       },
+       "summary": {
+        "ka": "გამოიკვლიე მოვლენათა ჰორიზონტი, გრავიტაციული საათები და სინათლის წითელი წანაცვლება.",
+        "en": "Explore the event horizon, gravitational clocks and light redshift."
+       }
+      },
+      {
+       "id": "singularity",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "სინგულარობა",
+        "en": "Singularity"
+       },
+       "summary": {
+        "ka": "დააკვირდი რადიალურ ვარდნას შავი ხვრელის ჰორიზონტის გავლით და შეისწავლე კლასიკური მოდელის ზღვარი.",
+        "en": "Follow radial free fall through a black-hole horizon and explore the limits of the classical model."
+       }
+      },
+      {
+       "id": "quantum-black-hole",
+       "ready": true,
+       "important": true,
+       "title": {
+        "ka": "კვანტური შავი ხვრელი — დვალი და გომესი",
+        "en": "Quantum black hole — Dvali and Gomez"
+       },
+       "summary": {
+        "ka": "თეორიულ კვანტურ N-მოდელში შავი ხვრელის ზომა და მასა კვანტების საშუალო რაოდენობის შემცირებისას მცირდება, ტემპერატურა კი იზრდება.",
+        "en": "In the theoretical quantum N-portrait, black-hole size and mass decrease as the mean number of quanta falls, while temperature rises."
+       }
+      },
+      {
+       "id": "higgs-boson",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "სტანდარტული მოდელი და ჰიგსის ბოზონი",
+        "en": "Standard Model & the Higgs Boson"
+       },
+       "summary": {
+        "ka": "შეაჯიბრე ნაწილაკები სინათლეს ჰიგსის ველში და შექმენი ჰიგსის ბოზონი კოლაიდერში — 3D-ში.",
+        "en": "Race particles against light through the Higgs field and create a Higgs boson in a collider — in 3D."
+       }
+      }
+     ]
     },
     {
-     "id": "gravitation",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "მსოფლიო მიზიდულობა და წონა",
-      "en": "Universal Gravitation & Weight"
+     "id": "quantum",
+     "name": {
+      "ka": "კვანტური მექანიკა",
+      "en": "Quantum Mechanics"
      },
-     "summary": {
-      "ka": "ყველა მასის მქონე სხეული იზიდავს ერთმანეთს. გაარკვიე, როგორ მოქმედებს მიზიდულობაზე მასა და მანძილი, და რით განსხვავდება წონა მასისგან.",
-      "en": "Every mass attracts every other mass. Explore how distance and mass affect gravity, and how weight differs from mass."
-     }
-    },
-    {
-     "id": "inclined-plane",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "დახრილი სიბრტყე და ხახუნი",
-      "en": "Inclined Plane & Friction"
-     },
-     "summary": {
-      "ka": "შეისწავლე, როგორ მოქმედებს დახრის კუთხე და ხახუნი სხეულზე მოქმედ ძალებსა და მის სრიალზე.",
-      "en": "Explore how a ramp's angle and friction affect the forces on a body and how easily it slides."
-     }
-    },
-    {
-     "id": "work-power",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "მუშაობა და სიმძლავრე",
-      "en": "Work & Power"
-     },
-     "summary": {
-      "ka": "გასწიე ყუთი და აწიე ტვირთი: ნახე, როდის ასრულებს ძალა მუშაობას, სად მიდის ის და რატომ განსხვავდება ამწე ადამიანისგან მხოლოდ სიმძლავრით.",
-      "en": "Pull a crate and lift loads: see when a force does work, where the work goes, and why a crane only differs from a person in power."
-     }
-    },
-    {
-     "id": "energy-conservation",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ენერგიის მუდმივობის კანონი",
-      "en": "Energy Conservation"
-     },
-     "summary": {
-      "ka": "დააკვირდი, როგორ გარდაიქმნება ენერგია ერთი სახიდან მეორეში. ჩაკეტილ სისტემაში ჯამური ენერგია უცვლელია, ხოლო ხახუნი მექანიკურ ენერგიას სითბოდ გარდაქმნის.",
-      "en": "Follow energy as it changes between forms. In an isolated system, the total stays constant; friction turns some mechanical energy into heat."
-     }
-    },
-    {
-     "id": "collisions",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "დრეკადი და არადრეკადი დაჯახება",
-      "en": "Elastic & Inelastic Collisions"
-     },
-     "summary": {
-      "ka": "დააჯახე ორი სხეული, შეადარე იმპულსი და ენერგია, შემდეგ კი კედლებს შორის დაჯახება გაიმეორე.",
-      "en": "Collide two bodies, compare momentum and energy, and repeat the collision between walls."
-     }
-    },
-    {
-     "id": "newtons-cradle",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ნიუტონის აკვანი",
-      "en": "Newton’s Cradle"
-     },
-     "summary": {
-      "ka": "გაუშვი ერთი ან ორი ბურთულა და დააკვირდი მოძრაობის გადაცემას ხუთ ბურთულაში. შეადარე იმპულსი, ენერგია და რხევის დრო.",
-      "en": "Release one or two balls and watch motion pass through a row of five. Compare momentum, energy and swing timing."
-     }
-    },
-    {
-     "id": "seesaw",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ბერკეტი და ძალის მომენტი",
-      "en": "Seesaw: Levers & Torque"
-     },
-     "summary": {
-      "ka": "გააწონასწორე ორი ბავშვი ორმხრივ საქანელაზე და აღმოაჩინე, როგორ ქმნის წონა და საყრდენამდე მანძილი ძალის მომენტს.",
-      "en": "Balance two children on a seesaw and discover how weight and distance from the pivot create torque."
-     }
-    },
-    {
-     "id": "center-of-mass",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "მასათა ცენტრი და მდგრადობა",
-      "en": "Center of Mass & Stability"
-     },
-     "summary": {
-      "ka": "გადაადგილე მასები საყრდენზე და ნახე, როგორ განსაზღვრავს მათი საერთო მასათა ცენტრი წონასწორობასა და გადაბრუნებას.",
-      "en": "Move masses on a support and see how their combined centre of mass determines balance and tipping."
-     }
-    },
-    {
-     "id": "pulleys",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ჭოჭონაქები",
-      "en": "Pulleys"
-     },
-     "summary": {
-      "ka": "აწიე მძიმე ტვირთი უძრავი და მოძრავი ჭოჭონაქებით და ნახე, რატომ ნიშნავს ნაკლები ძალა მეტი თოკის გამოწევას.",
-      "en": "Lift a heavy load with fixed and movable pulleys and see why less force means more rope to pull."
-     }
-    },
-    {
-     "id": "pressure",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "წნევა",
-      "en": "Pressure"
-     },
-     "summary": {
-      "ka": "დადექი თოვლზე ჩექმებით, თხილამურებით ან მაღალი ქუსლით და ნახე, როგორ ცვლის ფართობი წნევას; შემდეგ ზონდი წყალში, ზეთში ან ვერცხლისწყალში ჩაუშვი და დააკვირდი, როგორ იზრდება წნევა სიღრმესთან ერთად.",
-      "en": "Stand on snow in boots, on skis or in high heels and see how the area changes the pressure; then lower a probe into water, oil or mercury and watch the pressure grow with depth."
-     }
-    },
-    {
-     "id": "pascal-law",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "პასკალის კანონი და ჰიდრავლიკური წნეხი",
-      "en": "Pascal’s Law & Hydraulic Press"
-     },
-     "summary": {
-      "ka": "დატუმბე ჰიდრავლიკური დომკრატი და მცირე ძალით მანქანა ან სპილოც კი ასწიე: ორივე დგუშის ქვეშ წნევა ერთნაირია, ხოლო რასაც ძალაში იგებ, მანძილში აგებ.",
-      "en": "Pump a hydraulic jack and lift a car or even an elephant with a small force: the pressure is the same under both pistons, and what you win in force you lose in distance."
-     }
-    },
-    {
-     "id": "buoyancy",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "არქიმედეს კანონი: ცურვა და ჩაძირვა",
-      "en": "Archimedes’ Principle: Floating & Sinking"
-     },
-     "summary": {
-      "ka": "ჩააგდე კორპი, ხე, ყინული ან რკინა წყალში, ზღვის წყალში ან ვერცხლისწყალში. ნახე, რა ცურავს, რა სიღრმეზე და აწონე ის წყალში.",
-      "en": "Drop cork, wood, ice or iron into water, sea water or mercury. Watch what floats, how deep it sits, and weigh it under water."
-     }
-    },
-    {
-     "id": "fluid-flow",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "სითხის დინება და ბერნულის კანონი",
-      "en": "Fluid flow and Bernoulli’s principle"
-     },
-     "summary": {
-      "ka": "მილის განივკვეთის, დინების სიჩქარისა და წნევის ურთიერთკავშირი.",
-      "en": "The relationship between pipe cross-section, flow speed and pressure."
-     }
-    },
-    {
-     "id": "spring",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ზამბარა და ჰუკის კანონი",
-      "en": "Springs & Hooke's Law"
-     },
-     "summary": {
-      "ka": "გამოიკვლიე, როგორ განსაზღვრავს მასა და ზამბარის სიხისტე აღდგენით ძალასა და რხევის პერიოდს.",
-      "en": "Explore how mass and spring stiffness determine restoring force, oscillation and period."
-     }
-    },
-    {
-     "id": "pendulum",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ქანქარა",
-      "en": "Pendulum"
-     },
-     "summary": {
-      "ka": "ძაფზე ჩამოკიდებული ტვირთის რხევა. გაარკვიე, რაზეა დამოკიდებული რხევის პერიოდი და რაზე — არა.",
-      "en": "Swing a weight on a string. Find what the period depends on — and what it does not."
-     }
-    },
-    {
-     "id": "forced-oscillations",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "იძულებითი რხევები და რეზონანსი",
-      "en": "Forced oscillations and resonance"
-     },
-     "summary": {
-      "ka": "გარე ძალის სიხშირისა და ჩაქრობის გავლენა რხევის ამპლიტუდაზე.",
-      "en": "How driving frequency and damping affect oscillation amplitude."
-     }
-    },
-    {
-     "id": "foucault-pendulum",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ფუკოს ქანქარა",
-      "en": "Foucault Pendulum"
-     },
-     "summary": {
-      "ka": "ქანქარა ქვიშაზე ხატავს: ხაზებს, ელიფსებს და როზეტებს. შემდეგ კი დაინახე, როგორ ბრუნავს მის ქვეშ დედამიწა.",
-      "en": "A pendulum draws in sand: lines, ellipses and rosettes. Then watch the Earth turn underneath it."
-     }
+     "topics": [
+      {
+       "id": "photoelectric",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ფოტოეფექტი",
+        "en": "Photoelectric Effect"
+       },
+       "summary": {
+        "ka": "გაანათე ლითონი და ამოაგდე ელექტრონები: გაიგე, რატომ აქვს მნიშვნელობა სინათლის ფერს და არა სიკაშკაშეს, და ელექტრონების ენერგია ძაბვით გაზომე.",
+        "en": "Shine light on a metal and knock out electrons: discover why the colour of light matters and brightness does not, and measure the electrons' energy with a voltage."
+       }
+      },
+      {
+       "id": "quantum-double-slit",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ორმაგი ჭრილი: ფოტონები სათითაოდ",
+        "en": "Double slit: one photon at a time"
+       },
+       "summary": {
+        "ka": "დააგროვე ფოტონების ცალკეული დაფიქსირებები და დაინახე ინტერფერენციული სურათი. შეცვალე ტალღის სიგრძე და ჭრილების დაშორება, შემდეგ შეადარე წერტილები პროგნოზირებულ ალბათობებს.",
+        "en": "Collect individual photon detections and watch an interference pattern emerge. Change the wavelength and slit separation, then compare the dots with the predicted probabilities."
+       }
+      },
+      {
+       "id": "atomic-spectra",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ატომის ენერგეტიკული დონეები და სპექტრი",
+        "en": "Atomic energy levels and spectra"
+       },
+       "summary": {
+        "ka": "ენერგეტიკულ დონეებს შორის გადასვლები და გამოსხივების სპექტრული ხაზები.",
+        "en": "Transitions between energy levels and the resulting emission lines."
+       }
+      },
+      {
+       "id": "particle-in-a-box",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "ნაწილაკი ყუთში",
+        "en": "Particle in a box"
+       },
+       "summary": {
+        "ka": "რატომ აქვს ჩაკეტილ ელექტრონს მხოლოდ გარკვეული ენერგიები და სად შეიძლება მისი აღმოჩენა.",
+        "en": "Why a trapped electron has only certain energies, and where it can be found."
+       }
+      },
+      {
+       "id": "quantum-tunneling",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "კვანტური გვირაბული ეფექტი",
+        "en": "Quantum tunneling"
+       },
+       "summary": {
+        "ka": "ნაწილაკის ენერგიისა და ბარიერის ზომის გავლენა ბარიერში გავლის ალბათობაზე.",
+        "en": "How particle energy and barrier dimensions affect transmission probability."
+       }
+      },
+      {
+       "id": "schrodinger-cat",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "შრედინგერის კატა",
+        "en": "Schrödinger's cat"
+       },
+       "summary": {
+        "ka": "აზრობრივი ექსპერიმენტი ერთი ატომითა და მძინარე კატით: რას წინასწარმეტყველებს კვანტური მექანიკა ყუთის გახსნამდე.",
+        "en": "A thought experiment with one atom and a sleeping cat: what quantum mechanics predicts before you open the box."
+       }
+      }
+     ]
     }
    ]
   },
   {
-   "id": "thermodynamics",
-   "name": {
-    "ka": "თერმოდინამიკა",
-    "en": "Thermodynamics"
-   },
-   "topics": [
+   "id": "biology",
+   "count": 108,
+   "ready": 1,
+   "categories": [
     {
-     "id": "thermal-expansion",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "სითბური გაფართოება",
-      "en": "Thermal Expansion"
+     "id": "living-world",
+     "name": {
+      "ka": "ცოცხალი სამყარო",
+      "en": "The living world"
      },
-     "summary": {
-      "ka": "გააცხელე და გააგრილე ბურთი და რგოლი 3D-ში: ნახე, რატომ ვერ გადის ცხელი ბურთი და როგორ ეხმარება რგოლის გათბობა.",
-      "en": "Heat and cool a ball and ring in 3D: discover why a hot ball gets stuck and why heating the ring opens the way."
-     }
+     "topics": [
+      {
+       "id": "signs-of-life",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "რას ნიშნავს, იყო ცოცხალი?",
+        "en": "What does it mean to be alive?"
+       },
+       "summary": {
+        "ka": "შეადარე სანთლის ალი, კრისტალი, თესლი და ბაქტერია და გაარკვიე, სიცოცხლის რომელი ნიშნები აქვს თითოეულს.",
+        "en": "Compare a candle flame, a crystal, a seed and a bacterium, and find out which signs of life each one has."
+       }
+      },
+      {
+       "id": "scale-of-life",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სიცოცხლის მასშტაბი",
+        "en": "The scale of life"
+       },
+       "summary": {
+        "ka": "გაიარე გზა ვეშაპიდან ვირუსამდე და ნახე, რამდენჯერ მცირდება ზომა ყოველ ნაბიჯზე.",
+        "en": "Zoom from a whale to a virus and see how many times smaller each step is."
+       }
+      },
+      {
+       "id": "microscope",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "მიკროსკოპი",
+        "en": "The microscope"
+       },
+       "summary": {
+        "ka": "შეცვალე გადიდება, ფოკუსი და განათება და ნახე, როგორ ხდება უხილავი ხილული.",
+        "en": "Change the magnification, focus and light, and see how the invisible becomes visible."
+       }
+      },
+      {
+       "id": "levels-of-life",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "უჯრედიდან ორგანიზმამდე",
+        "en": "From cell to organism"
+       },
+       "summary": {
+        "ka": "როგორ ქმნის უჯრედები ქსოვილს, ქსოვილები ორგანოს, ორგანოები კი ერთიან სხეულს.",
+        "en": "How cells form tissues, tissues form organs, and organs work together as one body."
+       }
+      },
+      {
+       "id": "classification",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ორგანიზმების დაჯგუფება",
+        "en": "Grouping living things"
+       },
+       "summary": {
+        "ka": "დააჯგუფე ორგანიზმები ნიშნების მიხედვით და შეადგინე სარკვევი.",
+        "en": "Sort organisms by their features and build an identification key."
+       }
+      },
+      {
+       "id": "fair-experiment",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "როგორ დავგეგმოთ ცდა",
+        "en": "A fair experiment"
+       },
+       "summary": {
+        "ka": "რატომ სჭირდება ცდას საკონტროლო ჯგუფი და ბევრი გამეორება: თესლების გაღივების მაგალითი.",
+        "en": "Why an experiment needs a control group and many repeats, shown with sprouting seeds."
+       }
+      }
+     ]
     },
     {
-     "id": "heat-transfer",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "სითბოს გადაცემა",
-      "en": "Heat Transfer"
+     "id": "cells",
+     "name": {
+      "ka": "უჯრედი",
+      "en": "The cell"
      },
-     "summary": {
-      "ka": "დააკვირდი, როგორ კარგავს ცხელი სასმელი სითბოს ჭიქის კედელში თბოგამტარობით, ჰაერში კონვექციით და გამოსხივებით, და შეცვალე კედელი, ზედაპირი და ჰაერის დენა, რომ ცხელი შეინარჩუნო ან სწრაფად გააცივო.",
-      "en": "Watch a hot drink lose heat by conduction through the cup, by convection to the air and by radiation, and change the wall, the surface and the airflow to keep it warm or cool it fast."
-     }
+     "topics": [
+      {
+       "id": "cell-structure",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "უჯრედის აგებულება",
+        "en": "Inside the cell"
+       },
+       "summary": {
+        "ka": "შეადარე ცხოველის, მცენარისა და ბაქტერიის უჯრედები და ნახე, რას აკეთებს თითოეული ნაწილი.",
+        "en": "Compare animal, plant and bacterial cells and see what each part does."
+       }
+      },
+      {
+       "id": "cell-size",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "რატომ არის უჯრედი პატარა?",
+        "en": "Why are cells small?"
+       },
+       "summary": {
+        "ka": "ზრდისას უჯრედის მოცულობა ზედაპირს უსწრებს: იპოვე ზომა, რომლის შემდეგაც საკვები ვეღარ ასწრებს მიღწევას.",
+        "en": "As a cell grows, its volume outruns its surface: find the size at which food no longer arrives in time."
+       }
+      },
+      {
+       "id": "diffusion",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "დიფუზია",
+        "en": "Diffusion"
+       },
+       "summary": {
+        "ka": "მოლეკულების უწესრიგო მოძრაობა კონცენტრაციას თავისით ათანაბრებს.",
+        "en": "Random motion of molecules evens out a concentration without any outside help."
+       }
+      },
+      {
+       "id": "osmosis",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ოსმოსი",
+        "en": "Osmosis"
+       },
+       "summary": {
+        "ka": "წყალი მემბრანაში გადის და უჯრედი იბერება ან იჭმუხნება: ეს გარემოს მარილიანობაზეა დამოკიდებული.",
+        "en": "Water crosses a membrane, and the cell swells or shrinks depending on the salt around it."
+       }
+      },
+      {
+       "id": "membrane-transport",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ტრანსპორტი მემბრანაში",
+        "en": "Transport across the membrane"
+       },
+       "summary": {
+        "ka": "არხები იონებს ენერგიის დახარჯვის გარეშე ატარებს, ტუმბოები კი კონცენტრაციის საპირისპიროდ ენერგიით გადაჰყავს.",
+        "en": "Channels let ions through for free, while pumps spend energy to push them uphill."
+       }
+      },
+      {
+       "id": "mitosis",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "უჯრედის გაყოფა: მიტოზი",
+        "en": "Cell division: mitosis"
+       },
+       "summary": {
+        "ka": "თვალი მიადევნე ქრომოსომებს, როცა ერთი უჯრედიდან ორი ერთნაირი უჯრედი წარმოიქმნება.",
+        "en": "Follow the chromosomes as one cell becomes two identical ones."
+       }
+      },
+      {
+       "id": "cell-cycle",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "უჯრედის ციკლი და კიბო",
+        "en": "The cell cycle and cancer"
+       },
+       "summary": {
+        "ka": "საკონტროლო წერტილები დაზიანებულ უჯრედს გაყოფას უკრძალავს; გამორთე ისინი და ნახე, რა მოხდება.",
+        "en": "Checkpoints stop a damaged cell from dividing; switch them off and watch what happens."
+       }
+      },
+      {
+       "id": "stem-cells",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ღეროვანი უჯრედები",
+        "en": "Stem cells"
+       },
+       "summary": {
+        "ka": "როგორ ხდება ერთი უჯრედი კუნთის, სისხლის ან ნერვული უჯრედი მიღებული სიგნალების მიხედვით.",
+        "en": "How one cell can become muscle, blood or nerve, depending on the signals it receives."
+       }
+      }
+     ]
     },
     {
-     "id": "phase-changes",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "დნობა, დუღილი და აგრეგატული გარდაქმნები",
-      "en": "Melting, Boiling & Phase Changes"
+     "id": "plants",
+     "name": {
+      "ka": "მცენარეები",
+      "en": "Plants"
      },
-     "summary": {
-      "ka": "ათბე ყინული, სანამ გადნება, ადუღდება და ორთქლად იქცევა. დააკვირდი, როგორ ჩერდება ტემპერატურა პლატოებზე და როგორ იცვლის ნაწილაკები მოძრაობას.",
-      "en": "Heat ice until it melts, boils and turns to steam. Watch the temperature stop on the plateaus, and the particles change their dance."
-     }
+     "topics": [
+      {
+       "id": "germination",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "თესლის გაღივება",
+        "en": "Germination"
+       },
+       "summary": {
+        "ka": "რომელი თესლი გაღივდება უფრო მალე: შეცვალე წყალი, სითბო და ჰაერი.",
+        "en": "Which seeds sprout sooner: change the water, warmth and air."
+       }
+      },
+      {
+       "id": "photosynthesis",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ფოტოსინთეზი",
+        "en": "Photosynthesis"
+       },
+       "summary": {
+        "ka": "შეცვალე სინათლე, ნახშირორჟანგი და ტემპერატურა და დათვალე ჟანგბადის ბუშტუკები.",
+        "en": "Change the light, carbon dioxide and temperature, and count the oxygen bubbles."
+       }
+      },
+      {
+       "id": "transpiration",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "წყლის გზა მცენარეში",
+        "en": "Water’s path through a plant"
+       },
+       "summary": {
+        "ka": "როგორ ადის წყალი ფესვიდან ყველაზე მაღალ ფოთლამდე ტუმბოს გარეშე.",
+        "en": "How water climbs from the roots to the top leaf without a pump."
+       }
+      },
+      {
+       "id": "stomata",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ბაგეები",
+        "en": "Stomata"
+       },
+       "summary": {
+        "ka": "ფოთლის პაწაწინა ხვრელები ნახშირორჟანგს უშვებს, მაგრამ წყალს კარგავს: იპოვე საუკეთესო წონასწორობა.",
+        "en": "Tiny pores let carbon dioxide in but lose water: find the best balance for the day."
+       }
+      },
+      {
+       "id": "plant-nutrition",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "მცენარის კვება ნიადაგიდან",
+        "en": "What plants need from the soil"
+       },
+       "summary": {
+        "ka": "მოაკელი აზოტი, ფოსფორი ან კალიუმი და ნახე, როგორ იცვლება ზრდა.",
+        "en": "Take away nitrogen, phosphorus or potassium and see how growth changes."
+       }
+      },
+      {
+       "id": "phototropism",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "მცენარე სინათლისკენ იხრება",
+        "en": "Bending towards light"
+       },
+       "summary": {
+        "ka": "ზრდის ჰორმონი ჩრდილიან მხარეს გროვდება და ყლორტი სინათლისკენ იხრება.",
+        "en": "A growth hormone gathers on the shaded side, and the shoot turns to the light."
+       }
+      },
+      {
+       "id": "pollination",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "დამტვერვა",
+        "en": "Pollination"
+       },
+       "summary": {
+        "ka": "ფუტკარი, ქარი და ყვავილი: რაზეა დამოკიდებული, რამდენი თესლი გაჩნდება.",
+        "en": "Bees, wind and flowers: what decides how many seeds are set."
+       }
+      }
+     ]
     },
     {
-     "id": "gas-laws",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "აირის კანონები",
-      "en": "Gas Laws"
+     "id": "animals",
+     "name": {
+      "ka": "ცხოველები",
+      "en": "Animals"
      },
-     "summary": {
-      "ka": "ცილინდრში მოთავსებული აირი შეკუმშე, გააცხელე ან გააცივე და დააკვირდი, როგორ იცვლება ერთად მისი წნევა, მოცულობა და ტემპერატურა — ბოილ-მარიოტის, შარლისა და გეი-ლუსაკის კანონები და იდეალური აირის კანონი pV = nRT.",
-      "en": "Squeeze, heat or cool a gas in a cylinder and watch its pressure, volume and temperature change together — the laws of Boyle, Charles and Gay-Lussac and the ideal gas law pV = nRT."
-     }
+     "topics": [
+      {
+       "id": "metamorphosis",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "მეტამორფოზი",
+        "en": "Metamorphosis"
+       },
+       "summary": {
+        "ka": "კვერცხიდან პეპლამდე: როგორ აჩქარებს ან ანელებს სითბო თითოეულ სტადიას.",
+        "en": "From egg to butterfly: how warmth speeds up or slows down each stage."
+       }
+      },
+      {
+       "id": "warm-and-cold-blooded",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "თბილსისხლიანი და ცივსისხლიანი",
+        "en": "Warm-blooded and cold-blooded"
+       },
+       "summary": {
+        "ka": "შეადარე თაგვი და ხვლიკი, როცა გარეთ აცივდება.",
+        "en": "Compare a mouse and a lizard as the weather gets colder."
+       }
+      },
+      {
+       "id": "body-size",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სხეულის ზომა და სითბო",
+        "en": "Body size and heat"
+       },
+       "summary": {
+        "ka": "რატომ ჭამს თაგვი გამუდმებით და რატომ აქვს სპილოს დიდი ყურები.",
+        "en": "Why a mouse must eat all the time and an elephant has big ears."
+       }
+      },
+      {
+       "id": "fish-gills",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "როგორ სუნთქავს თევზი",
+        "en": "How a fish breathes"
+       },
+       "summary": {
+        "ka": "სისხლი და წყალი საპირისპირო მიმართულებით მიედინება და ამიტომ სისხლში მეტი ჟანგბადი გადადის.",
+        "en": "Blood and water flow in opposite directions, and so more oxygen passes into the blood."
+       }
+      },
+      {
+       "id": "bird-flight",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "როგორ დაფრინავს ჩიტი",
+        "en": "How a bird flies"
+       },
+       "summary": {
+        "ka": "შეცვალე ფრთა, წონა და ფრთების ქნევის სიხშირე და ნახე, რა აკავებს ჩიტს ჰაერში.",
+        "en": "Change the wing, the weight and the flapping rate, and find what keeps a bird in the air."
+       }
+      },
+      {
+       "id": "bee-dance",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ფუტკრის ცეკვა",
+        "en": "The bees’ dance"
+       },
+       "summary": {
+        "ka": "ამოიკითხე ცეკვა, რომელიც სკას ყვავილების მიმართულებასა და მანძილს ატყობინებს.",
+        "en": "Read the dance that tells the hive the direction and distance of the flowers."
+       }
+      },
+      {
+       "id": "flocking",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "გუნდი და ქარავანი",
+        "en": "Flocks and shoals"
+       },
+       "summary": {
+        "ka": "თითოეული ცხოველის სამი მარტივი წესი მთელ ჯგუფს ერთიანად ამოძრავებს.",
+        "en": "Three simple rules for each animal make the whole group move as one."
+       }
+      }
+     ]
     },
     {
-     "id": "first-law-thermodynamics",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "თერმოდინამიკის პირველი კანონი",
-      "en": "First law of thermodynamics"
+     "id": "human-body",
+     "name": {
+      "ka": "ადამიანის ორგანიზმი",
+      "en": "The human body"
      },
-     "summary": {
-      "ka": "სითბო, მუშაობა და აირის შინაგანი ენერგიის ცვლილება დგუშიან ცილინდრში.",
-      "en": "Heat, work and changes in gas internal energy in a piston cylinder."
-     }
+     "topics": [
+      {
+       "id": "muscles-and-joints",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "კუნთები და სახსრები",
+        "en": "Muscles and joints"
+       },
+       "summary": {
+        "ka": "ხელი როგორც ბერკეტი: რა ძალით ეწევა ბიცეფსი, რომ სიმძიმე დაიჭიროს.",
+        "en": "The arm as a lever: how hard the biceps pulls to hold a weight."
+       }
+      },
+      {
+       "id": "heart",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "გული",
+        "en": "The heart"
+       },
+       "summary": {
+        "ka": "შეცვალე პულსი და დარტყმითი მოცულობა და ნახე, როგორ ივსება და იკუმშება გულის საკნები.",
+        "en": "Change the pulse and the stroke volume, and watch the chambers fill and pump."
+       }
+      },
+      {
+       "id": "blood-pressure",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სისხლძარღვები და წნევა",
+        "en": "Blood vessels and pressure"
+       },
+       "summary": {
+        "ka": "ოდნავ შეავიწროე სისხლძარღვი და ნახე, რამდენად იცვლება სისხლის დინება და წნევა.",
+        "en": "Narrow a vessel slightly and see how strongly the flow and the pressure change."
+       }
+      },
+      {
+       "id": "breathing",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სუნთქვა",
+        "en": "Breathing"
+       },
+       "summary": {
+        "ka": "დიაფრაგმა ქვევით ეშვება და ჰაერი ფილტვებში შედის: გაზომე თითოეული ჩასუნთქვის მოცულობა.",
+        "en": "The diaphragm moves down and air flows in: measure the volume of each breath."
+       }
+      },
+      {
+       "id": "oxygen-transport",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "როგორ გადააქვს სისხლს ჟანგბადი",
+        "en": "How blood carries oxygen"
+       },
+       "summary": {
+        "ka": "ჰემოგლობინი ჟანგბადს ფილტვებში იერთებს და იქ გასცემს, სადაც საჭიროა.",
+        "en": "Haemoglobin loads oxygen in the lungs and releases it where it is needed."
+       }
+      },
+      {
+       "id": "digestion",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "საჭმლის მონელება",
+        "en": "Digestion"
+       },
+       "summary": {
+        "ka": "საკვების მოგზაურობა: სად იშლება და შეიწოვება სახამებელი, ცილა და ცხიმი.",
+        "en": "Food’s journey: where starch, protein and fat are broken down and absorbed."
+       }
+      },
+      {
+       "id": "kidneys",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "თირკმელები",
+        "en": "The kidneys"
+       },
+       "summary": {
+        "ka": "როგორ ფილტრავს თირკმელები სისხლს და როგორ წყვეტს, რამდენი წყალი დარჩეს ორგანიზმში.",
+        "en": "How the kidneys filter blood and decide how much water to keep."
+       }
+      },
+      {
+       "id": "body-temperature",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სხეულის ტემპერატურა",
+        "en": "Body temperature"
+       },
+       "summary": {
+        "ka": "ოფლიანობა, კანკალი და სისხლის ნაკადი სხეულს 37 °C-თან ახლოს ინარჩუნებს.",
+        "en": "Sweating, shivering and blood flow keep the body near 37 °C."
+       }
+      },
+      {
+       "id": "blood-sugar",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "შაქარი სისხლში",
+        "en": "Blood sugar"
+       },
+       "summary": {
+        "ka": "ჭამის შემდეგ შაქარს ინსულინი ამცირებს; ნახე, რა იცვლება დიაბეტის დროს.",
+        "en": "After a meal insulin brings sugar down; see what changes in diabetes."
+       }
+      },
+      {
+       "id": "blood-groups",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სისხლის ჯგუფები",
+        "en": "Blood groups"
+       },
+       "summary": {
+        "ka": "შეურიე დონორისა და მიმღების სისხლი და გაარკვიე, რომელი წყვილია თავსებადი.",
+        "en": "Mix donor and recipient blood, and find out which pairs are compatible."
+       }
+      }
+     ]
     },
     {
-     "id": "heat-engine",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "სითბური ძრავა",
-      "en": "Heat engines"
+     "id": "nervous-system",
+     "name": {
+      "ka": "ნერვული სისტემა და გრძნობები",
+      "en": "Nerves and senses"
      },
-     "summary": {
-      "ka": "ტემპერატურების გავლენა სითბური ძრავის მუშაობასა და მარგი ქმედების კოეფიციენტზე.",
-      "en": "How reservoir temperatures affect work output and thermal efficiency."
-     }
-    }
-   ]
-  },
-  {
-   "id": "electricity",
-   "name": {
-    "ka": "ელექტრობა",
-    "en": "Electricity"
-   },
-   "topics": [
-    {
-     "id": "electric-charge",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ელექტრული მუხტი: მიზიდვა და განზიდვა",
-      "en": "Electric Charge: Attraction & Repulsion"
-     },
-     "summary": {
-      "ka": "გაიგე, რატომ მიიზიდება ან განიზიდება მუხტები, როგორ იმუხტება სხეული და რატომ იზიდავს დამუხტული სახაზავი ნეიტრალურ ქაღალდს.",
-      "en": "Learn why charges attract or repel, how objects become charged, and why a charged ruler attracts neutral paper."
-     }
+     "topics": [
+      {
+       "id": "reaction-time",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "რეფლექსი და რეაქციის დრო",
+        "en": "Reflex and reaction time"
+       },
+       "summary": {
+        "ka": "გაზომე საკუთარი რეაქცია და თვალი მიადევნე სიგნალის გზას ნერვებში.",
+        "en": "Measure your own reaction and follow the signal’s path through the nerves."
+       }
+      },
+      {
+       "id": "eye",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "თვალი",
+        "en": "The eye"
+       },
+       "summary": {
+        "ka": "ბროლი ფორმას იცვლის და გამოსახულებას აფოკუსებს: ნახე, როგორ სწორდება ახლომხედველობა და შორსმხედველობა.",
+        "en": "The lens changes shape to focus: see how short and long sight are corrected."
+       }
+      },
+      {
+       "id": "hearing",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სმენა",
+        "en": "Hearing"
+       },
+       "summary": {
+        "ka": "როგორ არჩევს შიგნითა ყური მაღალ და დაბალ ბგერებს.",
+        "en": "How the inner ear separates high and low tones."
+       }
+      },
+      {
+       "id": "nerve-impulse",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ნერვული იმპულსი",
+        "en": "The nerve impulse"
+       },
+       "summary": {
+        "ka": "სუსტი გაღიზიანება უშედეგოა, უფრო ძლიერი კი აქსონზე სრულ სიგნალს უშვებს.",
+        "en": "A weak push does nothing, a stronger one fires a full signal along the axon."
+       }
+      },
+      {
+       "id": "synapse",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სინაფსი",
+        "en": "The synapse"
+       },
+       "summary": {
+        "ka": "სიგნალი ერთი ნეირონიდან მეორეზე ქიმიურ შუამავლებს გადააქვთ.",
+        "en": "Chemical messengers carry the signal across the gap between two neurons."
+       }
+      },
+      {
+       "id": "learning-memory",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "დასწავლა და მეხსიერება",
+        "en": "Learning and memory"
+       },
+       "summary": {
+        "ka": "ერთად მომუშავე კავშირები ძლიერდება: ასწავლე პატარა ნეირონულ ქსელს სურათის ცნობა.",
+        "en": "Connections that are used together grow stronger: teach a small network a pattern."
+       }
+      },
+      {
+       "id": "biological-clock",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ბიოლოგიური საათი",
+        "en": "The biological clock"
+       },
+       "summary": {
+        "ka": "დღეღამური რიტმი სიბნელეშიც გრძელდება; ნახე, როგორ ასწორებს მას სინათლე შორეული ფრენის შემდეგ.",
+        "en": "A daily rhythm goes on even in the dark; see how light resets it after a long flight."
+       }
+      }
+     ]
     },
     {
-     "id": "coulomb-law",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "კულონის კანონი",
-      "en": "Coulomb's Law"
+     "id": "microbes",
+     "name": {
+      "ka": "მიკრობები და იმუნიტეტი",
+      "en": "Microbes and immunity"
      },
-     "summary": {
-      "ka": "გადაადგილე საცდელი მუხტი სახაზავზე, შეცვალე მუხტები და გარემო და ნახე, როგორ მიჰყვება ძალა F = k·q₁·q₂ / r² კანონს — და როგორ იკრიბება რამდენიმე მუხტის ძალები.",
-      "en": "Slide a test charge along a ruler, change the charges and the medium, and watch how the force follows F = k·q₁·q₂ / r² — and how several charges add up."
-     }
+     "topics": [
+      {
+       "id": "bacterial-growth",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ბაქტერიების გამრავლება",
+        "en": "Growth of bacteria"
+       },
+       "summary": {
+        "ka": "ერთი ბაქტერიიდან ერთ ღამეში მილიონები ჩნდება, სანამ საკვები არ გამოილევა.",
+        "en": "One bacterium becomes millions overnight, until the food runs out."
+       }
+      },
+      {
+       "id": "fermentation",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "დუღილი: მაწონი და ღვინო",
+        "en": "Fermentation: matsoni and wine"
+       },
+       "summary": {
+        "ka": "ბაქტერიებისა და საფუარის მუშაობა: როგორ ცვლის შედეგს ტემპერატურა და შაქარი.",
+        "en": "Bacteria and yeast at work: how temperature and sugar change the result."
+       }
+      },
+      {
+       "id": "virus-replication",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "როგორ მრავლდება ვირუსი",
+        "en": "How a virus multiplies"
+       },
+       "summary": {
+        "ka": "ვირუსი დამოუკიდებლად ვერ მრავლდება: გაჰყევი მას უჯრედში და უკან.",
+        "en": "A virus cannot copy itself alone: follow it into a cell and out again."
+       }
+      },
+      {
+       "id": "bacteriophage",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ბაქტერია და ბაქტერიოფაგი",
+        "en": "Bacteria and bacteriophages"
+       },
+       "summary": {
+        "ka": "ვირუსები, რომლებიც ბაქტერიებს ანადგურებს: იპოვე სიმჭიდროვე, საიდანაც ისინი იმარჯვებს.",
+        "en": "Viruses that destroy bacteria: find the density at which they start to win."
+       }
+      },
+      {
+       "id": "antibiotics",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ანტიბიოტიკები",
+        "en": "Antibiotics"
+       },
+       "summary": {
+        "ka": "როგორ წყვეტს დოზა და მიღების დრო, დაიღუპება ბაქტერიები თუ აღდგება.",
+        "en": "How the dose and the timing decide whether the bacteria die or recover."
+       }
+      },
+      {
+       "id": "immune-response",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "იმუნური პასუხი",
+        "en": "The immune response"
+       },
+       "summary": {
+        "ka": "მიკრობთან პირველი შეხვედრა ნელია, მეორე კი სწრაფი: ეს იმუნური მეხსიერებაა.",
+        "en": "The first meeting with a microbe is slow, the second one is fast: that is immune memory."
+       }
+      },
+      {
+       "id": "epidemic",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ეპიდემია",
+        "en": "Epidemic"
+       },
+       "summary": {
+        "ka": "დაავადება ადამიანიდან ადამიანზე გადადის: შეცვალე კონტაქტები და ნახე, როგორ იცვლება პიკი.",
+        "en": "A disease spreads from person to person: change the contacts and see the peak move."
+       }
+      },
+      {
+       "id": "herd-immunity",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ვაქცინაცია და კოლექტიური იმუნიტეტი",
+        "en": "Vaccination and herd immunity"
+       },
+       "summary": {
+        "ka": "რამდენი ადამიანი უნდა აიცრას, რომ დაცული იყოს ისიც, ვისაც აცრა არ შეუძლია.",
+        "en": "How many people must be vaccinated to protect those who cannot be."
+       }
+      }
+     ]
     },
     {
-     "id": "electric-field",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ელექტრული ველი",
-      "en": "Electric Field"
+     "id": "ecology",
+     "name": {
+      "ka": "ეკოლოგია",
+      "en": "Ecology"
      },
-     "summary": {
-      "ka": "ნახე მუხტების უხილავი ველი წირებითა და ისრებით, საცდელი მუხტი ნებისმიერ ადგილას დააჩერე ძალის გასაზომად ან გაუშვი და უყურე, როგორ დაფრინავს დიპოლის, წყვილისა და კონდენსატორის ფირფიტების ველში.",
-      "en": "See the invisible field of charges as lines and arrows, hold a test charge anywhere to measure the force, or release it and watch it fly through dipoles, pairs and capacitor plates."
-     }
+     "topics": [
+      {
+       "id": "food-chain",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ენერგია კვებით ჯაჭვში",
+        "en": "Energy in a food chain"
+       },
+       "summary": {
+        "ka": "შემდეგ საფეხურზე ენერგიის მცირე ნაწილი გადადის: რამდენ ქორს გამოკვებავს ერთი მდელო?",
+        "en": "Only a small part of the energy reaches the next level: how many hawks can a meadow feed?"
+       }
+      },
+      {
+       "id": "food-web",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "კვებითი ქსელი",
+        "en": "The food web"
+       },
+       "summary": {
+        "ka": "ამოიღე ერთი სახეობა და ნახე, ვინ კიდევ გაქრება.",
+        "en": "Remove one species and see who else disappears."
+       }
+      },
+      {
+       "id": "population-growth",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "პოპულაციის ზრდა",
+        "en": "Population growth"
+       },
+       "summary": {
+        "ka": "ზრდა თავიდან სწრაფია და ჩერდება, როცა გარემოს შესაძლებლობები ამოიწურება.",
+        "en": "Growth is fast at first and stops when the environment is full."
+       }
+      },
+      {
+       "id": "predator-prey",
+       "ready": true,
+       "important": false,
+       "title": {
+        "ka": "მტაცებელი და მსხვერპლი",
+        "en": "Predator and prey"
+       },
+       "summary": {
+        "ka": "კურდღლები და მელიები ერთ მდელოზე: რატომ იზრდება და მცირდება მათი რიცხვი მორიგეობით და რა ინარჩუნებს წონასწორობას.",
+        "en": "Rabbits and foxes on one meadow: why their numbers rise and fall in turn, and what keeps the balance."
+       }
+      },
+      {
+       "id": "competition",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "კონკურენცია სახეობებს შორის",
+        "en": "Competition between species"
+       },
+       "summary": {
+        "ka": "ორ სახეობას ერთი და იგივე საკვები სჭირდება: როდის გადარჩება ორივე?",
+        "en": "Two species want the same food: when can both survive?"
+       }
+      },
+      {
+       "id": "symbiosis",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სიმბიოზი",
+        "en": "Symbiosis"
+       },
+       "summary": {
+        "ka": "თანაცხოვრება: როდის იგებს ორივე და როდის ცხოვრობს ერთი მეორის ხარჯზე.",
+        "en": "Living together: when both sides gain, and when one lives at the other’s expense."
+       }
+      },
+      {
+       "id": "succession",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "როგორ ბრუნდება ტყე",
+        "en": "How a forest returns"
+       },
+       "summary": {
+        "ka": "ხანძრის ან მეწყრის შემდეგ ბალახი, ბუჩქი და ხე ერთმანეთს ცვლის.",
+        "en": "After a fire or a landslide, grass, shrubs and trees replace one another."
+       }
+      },
+      {
+       "id": "island-species",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "კუნძულები და სახეობები",
+        "en": "Islands and species"
+       },
+       "summary": {
+        "ka": "რატომ არის ნაპირთან ახლოს მდებარე დიდ კუნძულზე მეტი სახეობა, ვიდრე პატარა და შორეულზე.",
+        "en": "Why a large island near the shore has more species than a small distant one."
+       }
+      },
+      {
+       "id": "carbon-cycle",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ნახშირბადის წრებრუნვა",
+        "en": "The carbon cycle"
+       },
+       "summary": {
+        "ka": "გაჰყევი ნახშირბადს ჰაერში, მცენარეებში, ნიადაგსა და ზღვაში და ნახე, რას ცვლის საწვავის წვა.",
+        "en": "Follow carbon through air, plants, soil and sea, and see what burning fuel adds."
+       }
+      },
+      {
+       "id": "climate-and-species",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "კლიმატის ცვლილება და სახეობები",
+        "en": "A changing climate"
+       },
+       "summary": {
+        "ka": "დათბობის გამო მთის სახეობები უფრო მაღლა გადადის: რამდენი ადგილი რჩება მათ?",
+        "en": "Warming pushes mountain species upwards: how much room is left?"
+       }
+      }
+     ]
     },
     {
-     "id": "capacitor",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "კონდენსატორი და ტევადობა",
-      "en": "Capacitors and capacitance"
+     "id": "metabolism",
+     "name": {
+      "ka": "სიცოცხლის ქიმია",
+      "en": "The chemistry of life"
      },
-     "summary": {
-      "ka": "ფირფიტების ზომის, დაშორებისა და დიელექტრიკის გავლენა ტევადობასა და დაგროვილ ენერგიაზე.",
-      "en": "How plate size, separation and dielectric affect capacitance and stored energy."
-     }
+     "topics": [
+      {
+       "id": "biomolecules",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სიცოცხლის მოლეკულები",
+        "en": "The molecules of life"
+       },
+       "summary": {
+        "ka": "ააწყვე ნახშირწყლები, ცხიმები, ცილები და ნუკლეინის მჟავები პატარა ნაწილებისგან.",
+        "en": "Build carbohydrates, fats, proteins and nucleic acids from small parts."
+       }
+      },
+      {
+       "id": "ph-buffer",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "მჟავიანობა და ბუფერი",
+        "en": "Acidity and buffers"
+       },
+       "summary": {
+        "ka": "დაამატე მჟავა წვეთ-წვეთად და ნახე, როგორ ინარჩუნებს სისხლი pH-ს.",
+        "en": "Add acid drop by drop and see how blood keeps its pH steady."
+       }
+      },
+      {
+       "id": "enzymes",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ფერმენტები",
+        "en": "Enzymes"
+       },
+       "summary": {
+        "ka": "ბიოლოგიური კატალიზატორები: დაამატე სუბსტრატი, სანამ ყველა ფერმენტი არ დაკავდება.",
+        "en": "Biological catalysts: add more substrate until every enzyme is busy."
+       }
+      },
+      {
+       "id": "enzyme-inhibition",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "როგორ იბლოკება ფერმენტი",
+        "en": "How enzymes are blocked"
+       },
+       "summary": {
+        "ka": "ბევრი წამალი ფერმენტის დაბლოკვით მოქმედებს: შეადარე ამის ორი გზა.",
+        "en": "Many medicines work by blocking an enzyme: compare two ways to do it."
+       }
+      },
+      {
+       "id": "atp",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ატფ: უჯრედის ენერგეტიკული ვალუტა",
+        "en": "ATP: the cell’s energy currency"
+       },
+       "summary": {
+        "ka": "უჯრედი ერთსა და იმავე მოლეკულას გამუდმებით მუხტავს და ხარჯავს: დათვალე, რამდენჯერ.",
+        "en": "The cell keeps charging and spending the same molecule: count how often."
+       }
+      },
+      {
+       "id": "cellular-respiration",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "უჯრედული სუნთქვა",
+        "en": "Cellular respiration"
+       },
+       "summary": {
+        "ka": "როგორ იქცევა შაქარი და ჟანგბადი ენერგიად და რა ხდება, როცა ჟანგბადი არ ჰყოფნის.",
+        "en": "How sugar and oxygen become energy, and what happens when oxygen is short."
+       }
+      },
+      {
+       "id": "light-reactions",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ფოტოსინთეზი ქლოროპლასტში",
+        "en": "Photosynthesis inside the chloroplast"
+       },
+       "summary": {
+        "ka": "როგორ შლის სინათლე წყალს და როგორ ინახება მისი ენერგია შაქარში.",
+        "en": "How light splits water and its energy is stored in sugar."
+       }
+      }
+     ]
     },
     {
-     "id": "ohms-law",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ძაბვა, დენი და წინაღობა",
-      "en": "Voltage, Current & Resistance"
+     "id": "genetics",
+     "name": {
+      "ka": "გენეტიკა",
+      "en": "Genetics"
      },
-     "summary": {
-      "ka": "შეცვალე ძაბვა და წინაღობა და დააკვირდი, როგორ მიჰყვება დენი ომის კანონს; შემდეგ შეადარე რეზისტორი, სადენი, ნათურა და LED მათ I–U გრაფიკებზე.",
-      "en": "Change the voltage and the resistance and watch the current follow Ohm's law; then compare a resistor, a wire, a light bulb and an LED on their I–U graphs."
-     }
+     "topics": [
+      {
+       "id": "meiosis",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "მეიოზი",
+        "en": "Meiosis"
+       },
+       "summary": {
+        "ka": "როგორ წარმოიქმნება სასქესო უჯრედები ქრომოსომების ნახევრით და გენების განსხვავებული ნაკრებით.",
+        "en": "How sex cells form with half the chromosomes, each with its own mix of genes."
+       }
+      },
+      {
+       "id": "inheritance",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "როგორ გადადის ნიშანი",
+        "en": "How a trait is inherited"
+       },
+       "summary": {
+        "ka": "შეაჯვარე ბარდის ორი მცენარე და ნახე, საიდან მოდის შეფარდება 3 : 1.",
+        "en": "Cross two pea plants and see where the ratio 3 : 1 comes from."
+       }
+      },
+      {
+       "id": "two-traits",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ორი ნიშანი ერთად",
+        "en": "Two traits at once"
+       },
+       "summary": {
+        "ka": "ფერი და ფორმა დამოუკიდებლად გადადის და შეფარდება 9 : 3 : 3 : 1 ხდება.",
+        "en": "Colour and shape are inherited independently, and the ratio becomes 9 : 3 : 3 : 1."
+       }
+      },
+      {
+       "id": "dominance-types",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "როცა არცერთი გენი არ სჭარბობს",
+        "en": "When neither gene wins"
+       },
+       "summary": {
+        "ka": "წითელი და თეთრი ვარდისფერს იძლევა: არასრული დომინირება და კოდომინირება.",
+        "en": "Red and white give pink: incomplete dominance and codominance."
+       }
+      },
+      {
+       "id": "sex-linked-traits",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სქესთან შეჭიდული ნიშნები",
+        "en": "Traits linked to sex"
+       },
+       "summary": {
+        "ka": "რატომ გვხვდება დალტონიზმი ბიჭებში გაცილებით ხშირად.",
+        "en": "Why colour blindness is much more common in boys."
+       }
+      },
+      {
+       "id": "linked-genes",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "შეჭიდული გენები და კროსინგოვერი",
+        "en": "Linked genes and crossing over"
+       },
+       "summary": {
+        "ka": "ერთი ქრომოსომის გენები ერთად გადადის, გაცვლა კი მათ შორის მანძილს გვიჩვენებს.",
+        "en": "Genes on one chromosome travel together, and exchanges reveal the distance between them."
+       }
+      },
+      {
+       "id": "pedigree",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "გენეალოგიური ხე",
+        "en": "Family tree"
+       },
+       "summary": {
+        "ka": "ოჯახის ხის მიხედვით გაარკვიე, როგორ გადადის ნიშანი და რა არის რისკი.",
+        "en": "Work out from a family tree how a trait is inherited and what the risk is."
+       }
+      },
+      {
+       "id": "polygenic-traits",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სიმაღლე და კანის ფერი: ბევრი გენი",
+        "en": "Height and skin colour: many genes"
+       },
+       "summary": {
+        "ka": "შეკრიბე ბევრი მცირე ეფექტი და ზარისებრი მრუდი გამოჩნდება.",
+        "en": "Add up many small effects and a bell-shaped curve appears."
+       }
+      }
+     ]
     },
     {
-     "id": "circuits",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "მიმდევრობითი და პარალელური წრედები",
-      "en": "Series & Parallel Circuits"
+     "id": "evolution",
+     "name": {
+      "ka": "ევოლუცია",
+      "en": "Evolution"
      },
-     "summary": {
-      "ka": "შეაერთე სამი ნათურა მიმდევრობით, პარალელურად ან შერეულად. დააკვირდი დენს, შეადარე სიკაშკაშე და ამოხრახნე ნათურა, რომ ნახო, რა მოხდება.",
-      "en": "Wire three bulbs in series, in parallel or mixed. Watch the current flow, compare brightness, and unscrew a bulb to see what happens."
-     }
+     "topics": [
+      {
+       "id": "artificial-selection",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ხელოვნური გადარჩევა",
+        "en": "Selection by people"
+       },
+       "summary": {
+        "ka": "თავად აირჩიე მშობლები და ნახე, რამდენად შეიცვლება ჯიში ოც თაობაში.",
+        "en": "Choose the parents yourself and see how far a breed changes in twenty generations."
+       }
+      },
+      {
+       "id": "natural-selection",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ბუნებრივი გადარჩევა",
+        "en": "Natural selection"
+       },
+       "summary": {
+        "ka": "მტაცებელი უფრო შესამჩნევს ამჩნევს და პოპულაციის ფერი თავისით იცვლება.",
+        "en": "Predators notice the brighter ones: the colour of the population shifts by itself."
+       }
+      },
+      {
+       "id": "gene-equilibrium",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "როცა გენების სიხშირე არ იცვლება",
+        "en": "When genes do not change"
+       },
+       "summary": {
+        "ka": "გადარჩევის, მუტაციის, მიგრაციისა და შემთხვევითობის გარეშე გენების სიხშირე უცვლელია.",
+        "en": "Without selection, mutation, migration or chance, gene frequencies stay the same."
+       }
+      },
+      {
+       "id": "genetic-drift",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "გენების დრეიფი",
+        "en": "Genetic drift"
+       },
+       "summary": {
+        "ka": "მცირე პოპულაციაში გენი შეიძლება მხოლოდ შემთხვევითობის გამო გაქრეს.",
+        "en": "In a small population chance alone can make a gene disappear."
+       }
+      },
+      {
+       "id": "sexual-selection",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სქესობრივი გადარჩევა",
+        "en": "Sexual selection"
+       },
+       "summary": {
+        "ka": "რატომ აქვს ფარშევანგს ასეთი მოუხერხებელი კუდი.",
+        "en": "Why the peacock has such an inconvenient tail."
+       }
+      },
+      {
+       "id": "antibiotic-resistance",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ანტიბიოტიკებისადმი მდგრადობა",
+        "en": "Resistance to antibiotics"
+       },
+       "summary": {
+        "ka": "ევოლუცია რამდენიმე დღეში: შეწყვეტილ მკურნალობას გადარჩენილი ბაქტერიები მრავლდება.",
+        "en": "Evolution in a few days: the survivors of an unfinished treatment take over."
+       }
+      },
+      {
+       "id": "speciation",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "როგორ ჩნდება ახალი სახეობა",
+        "en": "How a new species appears"
+       },
+       "summary": {
+        "ka": "მთა ან მდინარე პოპულაციას ორად ყოფს და ნაწილები ერთმანეთს შორდება.",
+        "en": "A mountain or a river divides a population, and the two parts drift apart."
+       }
+      },
+      {
+       "id": "tree-of-life",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სიცოცხლის ხე",
+        "en": "The tree of life"
+       },
+       "summary": {
+        "ka": "შეადარე გენები, დათვალე განსხვავებები და ააგე სახეობების ნათესაობის ხე.",
+        "en": "Compare genes, count the differences and build a family tree of species."
+       }
+      },
+      {
+       "id": "fossil-dating",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "რამდენი წლისაა ნამარხი?",
+        "en": "How old is a fossil?"
+       },
+       "summary": {
+        "ka": "შრეები და რადიოაქტიური დაშლა წარსულის ასაკს გვეუბნება.",
+        "en": "Layers and radioactive decay tell the age of the past."
+       }
+      },
+      {
+       "id": "human-evolution",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ადამიანის ევოლუცია და დმანისი",
+        "en": "Human evolution and Dmanisi"
+       },
+       "summary": {
+        "ka": "შეადარე სხვადასხვა ეპოქის თავის ქალები, მათ შორის დმანისში აღმოჩენილი.",
+        "en": "Compare skulls from different ages, including those found at Dmanisi in Georgia."
+       }
+      }
+     ]
     },
     {
-     "id": "electric-power",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ელექტრული სიმძლავრე და ენერგია",
-      "en": "Electric Power & Energy"
+     "id": "molecular",
+     "name": {
+      "ka": "მოლეკულური ბიოლოგია",
+      "en": "Molecular biology"
      },
-     "summary": {
-      "ka": "ჩართე და გამორთე საყოფაცხოვრებო მოწყობილობები და უყურე, როგორ აჯამებს მრიცხველი ენერგიას: სიმძლავრე, დენი, კილოვატ-საათები, ქვითარი, ჩაიდნის ადუღება და ამომრთველის გამოთიშვა.",
-      "en": "Switch home appliances on and off and watch the meter add up the energy: power, current, kilowatt-hours, the bill, the kettle boiling and the breaker tripping."
-     }
-    }
-   ]
-  },
-  {
-   "id": "magnetism",
-   "name": {
-    "ka": "მაგნეტიზმი",
-    "en": "Magnetism"
-   },
-   "topics": [
-    {
-     "id": "magnetic-field",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "მაგნიტური ველი",
-      "en": "Magnetic Fields"
-     },
-     "summary": {
-      "ka": "გამოიკვლიე ღეროვანი მაგნიტის ველი და დააკვირდი კომპასის ისრის გასწორებას.",
-      "en": "Explore a bar magnet's field and watch a compass align with it."
-     }
+     "topics": [
+      {
+       "id": "dna-structure",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "დნმ-ის სპირალი",
+        "en": "The DNA helix"
+       },
+       "summary": {
+        "ka": "მოაბრუნე ორმაგი სპირალი და გაარკვიე, რომელი ასო რომელს უწყვილდება.",
+        "en": "Turn the double helix and find out which letter pairs with which."
+       }
+      },
+      {
+       "id": "dna-replication",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "დნმ-ის გაორმაგება",
+        "en": "Copying DNA"
+       },
+       "summary": {
+        "ka": "ორი ჯაჭვი ერთმანეთს შორდება და თითოეული ახლის ნიმუში ხდება.",
+        "en": "Two strands separate and each becomes a template for a new one."
+       }
+      },
+      {
+       "id": "transcription",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "დნმ-დან რნმ-მდე",
+        "en": "From DNA to RNA"
+       },
+       "summary": {
+        "ka": "გენი გადაიწერება შეტყობინებად, რომელსაც ბირთვიდან გასვლა შეუძლია.",
+        "en": "A gene is copied into a message that can leave the nucleus."
+       }
+      },
+      {
+       "id": "genetic-code",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "გენეტიკური კოდი",
+        "en": "The genetic code"
+       },
+       "summary": {
+        "ka": "სამი ასო ერთ ამინომჟავას ნიშნავს: წაიკითხე შეტყობინება და დაწერე საკუთარი.",
+        "en": "Three letters mean one amino acid: read a message and write your own."
+       }
+      },
+      {
+       "id": "protein-synthesis",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "რნმ-დან ცილამდე",
+        "en": "From RNA to protein"
+       },
+       "summary": {
+        "ka": "რიბოსომა შეტყობინებას კითხულობს და ამინომჟავებს ერთმანეთის მიყოლებით აერთებს.",
+        "en": "The ribosome reads the message and joins amino acids one after another."
+       }
+      },
+      {
+       "id": "mutations",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "მუტაციები",
+        "en": "Mutations"
+       },
+       "summary": {
+        "ka": "შეცვალე, ჩაამატე ან ამოიღე ერთი ასო და ნახე, რა დაემართება ცილას.",
+        "en": "Change, add or remove one letter and see what happens to the protein."
+       }
+      },
+      {
+       "id": "gene-regulation",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "გენების ჩართვა და გამორთვა",
+        "en": "Switching genes on and off"
+       },
+       "summary": {
+        "ka": "ბაქტერია ფერმენტს მხოლოდ მაშინ ამზადებს, როცა შესაბამისი შაქარი აქვს.",
+        "en": "A bacterium makes an enzyme only when its sugar is present."
+       }
+      },
+      {
+       "id": "epigenetics",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ეპიგენეტიკა",
+        "en": "Epigenetics"
+       },
+       "summary": {
+        "ka": "დნმ ერთია, შედეგი კი სხვადასხვა: ნიშნულები, რომლებიც წყვეტს, რომელი გენი წაიკითხება.",
+        "en": "The same DNA, a different result: marks that decide which genes are read."
+       }
+      },
+      {
+       "id": "protein-folding",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ცილის დახვევა",
+        "en": "Protein folding"
+       },
+       "summary": {
+        "ka": "ჯაჭვი თავისით პოულობს ფორმას; გააცხელე და ფორმა დაიკარგება.",
+        "en": "A chain finds its shape by itself; heat it and the shape is lost."
+       }
+      }
+     ]
     },
     {
-     "id": "lorentz-force",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ლორენცის ძალა",
-      "en": "Lorentz force"
+     "id": "modern-biology",
+     "name": {
+      "ka": "თანამედროვე ბიოლოგია",
+      "en": "Modern biology"
      },
-     "summary": {
-      "ka": "დამუხტული ნაწილაკის მოძრაობა მაგნიტურ ველში და მუხტის ნიშნის გავლენა ტრაექტორიაზე.",
-      "en": "Motion of a charged particle in a magnetic field and the effect of charge sign on its path."
-     }
-    },
-    {
-     "id": "electromagnet",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ელექტრომაგნიტები",
-      "en": "Electromagnets"
-     },
-     "summary": {
-      "ka": "შეცვალე ხვიის დენი, ხვიათა რაოდენობა და გულარი; გამოიკვლიე მართვადი მაგნიტური ველი.",
-      "en": "Wind a coil and vary its current, turns and core to explore a controllable magnetic field."
-     }
-    },
-    {
-     "id": "electric-motor",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ელექტროძრავა",
-      "en": "Electric Motor"
-     },
-     "summary": {
-      "ka": "გაატარე დენი კოჭაში ორ მაგნიტს შორის და უყურე, როგორ ბრუნავს: ნახე ძალები, კოლექტორი, რომელიც ბრუნვას არ აჩერებს, და სად მიდის ენერგია.",
-      "en": "Send a current through a coil between two magnets and watch it spin: see the forces, the commutator that keeps it turning, and where the energy goes."
-     }
-    },
-    {
-     "id": "induction",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ელექტრომაგნიტური ინდუქცია",
-      "en": "Electromagnetic Induction"
-     },
-     "summary": {
-      "ka": "მაგნიტი კოჭაში შეაცურე და გალვანომეტრს დააკვირდი: აღმოაჩინე, რომ დენს მხოლოდ ცვლილება ქმნის, და ნახე, როგორ ეწინააღმდეგება კოჭა (ლენცის წესი).",
-      "en": "Push a magnet into a coil and watch the galvanometer: discover that only a change makes a current, and see how the coil fights back (Lenz’s law)."
-     }
-    },
-    {
-     "id": "transformer",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ტრანსფორმატორი",
-      "en": "Transformer"
-     },
-     "summary": {
-      "ka": "შეცვალე ცვლადი ძაბვა ხვიების შეფარდების შეცვლით. გამოიკვლიე, როგორ გადასცემს ტრანსფორმატორი ენერგიას, რატომ არ მუშაობს მუდმივ დენზე და როგორ გადასცემს ელექტროქსელი დენს ეფექტიანად.",
-      "en": "Change AC voltage by changing the turns ratio. Explore how transformers transfer energy, why DC does not work, and how the power grid sends electricity efficiently."
-     }
-    }
-   ]
-  },
-  {
-   "id": "waves",
-   "name": {
-    "ka": "ტალღები და ბგერა",
-    "en": "Waves & Sound"
-   },
-   "topics": [
-    {
-     "id": "transverse-waves",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ტალღები: სიხშირე და ტალღის სიგრძე",
-      "en": "Waves: Frequency & Wavelength"
-     },
-     "summary": {
-      "ka": "შეცვალე სიხშირე, ამპლიტუდა და სიჩქარე; დააკვირდი ტალღის გავრცელებას და მისი სიგრძის ცვლილებას.",
-      "en": "Change frequency, amplitude and speed to see how a transverse wave travels and how its wavelength changes."
-     }
-    },
-    {
-     "id": "longitudinal-waves",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "გრძივი ტალღები",
-      "en": "Longitudinal Waves"
-     },
-     "summary": {
-      "ka": "დააკვირდი, როგორ აწვებიან და ექაჩებიან ნაწილაკები მეზობლებს ტალღის მიმართულებით: შეკუმშვები და გაიშვიათებები ზამბარის გასწვრივ მოძრაობს — ზუსტად ისე, როგორც ბგერა ჰაერში.",
-      "en": "Watch particles push and pull their neighbours along the direction of the wave: compressions and rarefactions travel along a spring — just like sound travels through air."
-     }
-    },
-    {
-     "id": "sound",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ბგერა და ტონის სიმაღლე",
-      "en": "Sound & Pitch"
-     },
-     "summary": {
-      "ka": "შეცვალე ტონის სიხშირე და სიძლიერე და დააკვირდი, როგორ ვრცელდება მისი შეკუმშვები ჰაერში, წყალში ან ფოლადში — შემდეგ ჩართე ხმა და მოისმინე ტონის სიმაღლე.",
-      "en": "Change the frequency and the loudness of a tone and watch its compressions travel through air, water or steel — then switch on the sound and hear the pitch."
-     }
-    },
-    {
-     "id": "interference",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ინტერფერენცია",
-      "en": "Interference"
-     },
-     "summary": {
-      "ka": "შეცვალე ორი გავრცელებადი ტალღის ფაზა და ამპლიტუდები და გამოიკვლიე, როგორ აძლიერებენ ან აქრობენ ისინი ერთმანეთს.",
-      "en": "Change the phase and amplitudes of two travelling waves to explore how they reinforce or cancel one another."
-     }
-    },
-    {
-     "id": "standing-waves",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "მდგარი ტალღები",
-      "en": "Standing Waves"
-     },
-     "summary": {
-      "ka": "აირჩიე ჰარმონიკა და დააკვირდი ორივე ბოლოთი დამაგრებულ თოკზე წარმოქმნილ კვანძებსა და მუცლებს; შეცვალე სიგრძე და ტალღის სიჩქარე და გამოიკვლიე რეზონანსი.",
-      "en": "Choose a harmonic and watch nodes and antinodes form on a string fixed at both ends; change its length and wave speed to explore resonance."
-     }
-    },
-    {
-     "id": "doppler",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "დოპლერის ეფექტი",
-      "en": "Doppler Effect"
-     },
-     "summary": {
-      "ka": "დააკვირდი, როგორ იკუმშება ან იწელება ბგერის ტალღის ფრონტები წყაროსა და დამკვირვებლის მოძრაობისას. შეადარე გამოცემული და მოსმენილი სიხშირეები.",
-      "en": "Watch sound wavefronts bunch up or spread out as a source and listener move. Compare emitted and heard frequencies."
-     }
-    }
-   ]
-  },
-  {
-   "id": "optics",
-   "name": {
-    "ka": "ოპტიკა",
-    "en": "Optics"
-   },
-   "topics": [
-    {
-     "id": "reflection",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "არეკვლა",
-      "en": "Reflection"
-     },
-     "summary": {
-      "ka": "მიმართე სხივი ბრტყელი სარკისკენ, შეადარე კუთხეები და აღმოაჩინე არეკვლის კანონი.",
-      "en": "Aim a ray at a plane mirror, compare the angles and discover the law of reflection."
-     }
-    },
-    {
-     "id": "mirrors",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "სფერული სარკეები",
-      "en": "Curved Mirrors"
-     },
-     "summary": {
-      "ka": "გამოიკვლიე ჩაზნექილი და ამოზნექილი სარკეები, მიჰყევი არეკლილ სხივებს და ააგე ნამდვილი ან წარმოსახვითი გამოსახულება.",
-      "en": "Explore concave and convex mirrors, trace reflected rays and build real or virtual images."
-     }
-    },
-    {
-     "id": "refraction",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "გარდატეხა და სნელის კანონი",
-      "en": "Refraction & Snell's Law"
-     },
-     "summary": {
-      "ka": "შეცვალე გარემოები და დაცემის კუთხე, მიჰყევი გარდატეხილ სხივს და შეამოწმე სნელის კანონი.",
-      "en": "Change the media and angle, follow the refracted ray and test Snell’s law."
-     }
-    },
-    {
-     "id": "total-internal-reflection",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "სრული შინაგანი არეკვლა",
-      "en": "Total Internal Reflection"
-     },
-     "summary": {
-      "ka": "იპოვე ზღვრული კუთხე და დააკვირდი სინათლის პირველ გარემოში დაბრუნებას.",
-      "en": "Find the critical angle and watch light return into the first medium."
-     }
-    },
-    {
-     "id": "lenses",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ლინზები",
-      "en": "Lenses"
-     },
-     "summary": {
-      "ka": "გადაადგილე საგანი შემკრები და გამბნევი ლინზების გარშემო და სხივებს მიჰყევი, რათა გაარკვიო, როგორ ცვლის ფოკუსური მანძილი გამოსახულების მდებარეობას, ზომასა და მიმართულებას.",
-      "en": "Move an object around converging and diverging lenses and follow the rays to discover how focal length changes image position, size and orientation."
-     }
-    },
-    {
-     "id": "prism",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "პრიზმა და დისპერსია",
-      "en": "Prisms & Dispersion"
-     },
-     "summary": {
-      "ka": "გაატარე თეთრი სინათლე პრიზმაში და ნახე, როგორ იშლება ცისარტყელად: შეცვალე ნივთიერება, კუთხე და პრიზმა და გაიგე, რატომ გადაიხრება იისფერი წითელზე მეტად.",
-      "en": "Send white light through a prism and watch it fan out into a rainbow: change the material, the angle and the prism to see why violet bends more than red."
-     }
-    },
-    {
-     "id": "double-slit",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ორმაგი ჭრილის ექსპერიმენტი",
-      "en": "Double-Slit Experiment"
-     },
-     "summary": {
-      "ka": "გაატარე სინათლე ორ ჭრილში და გამოიკვლიე ნათელი და ბნელი ინტერფერენციული ზოლები.",
-      "en": "Send light through two slits and explore the bright and dark interference fringes."
-     }
-    }
-   ]
-  },
-  {
-   "id": "space",
-   "name": {
-    "ka": "კოსმოსი",
-    "en": "Space"
-   },
-   "topics": [
-    {
-     "id": "solar-system",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "მზის სისტემა",
-      "en": "Solar System"
-     },
-     "summary": {
-      "ka": "გაეცანი მზესა და რვა პლანეტას 3D-ში, მათ რეალურ ორბიტებზე — დღევანდელი მდებარეობიდან.",
-      "en": "Explore the Sun and the eight planets in 3D on their real orbits — starting from where they are today."
-     }
-    },
-    {
-     "id": "moon-phases",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "მთვარის ფაზები",
-      "en": "Moon Phases"
-     },
-     "summary": {
-      "ka": "გაუშვი მთვარე დედამიწის გარშემო და ნახე, რატომ იზრდება და კლებულობს: მზე ყოველთვის ერთ ნახევარს ანათებს, ჩვენ კი ამ ნახევარს სხვადასხვა მხრიდან ვხედავთ. გაიგე, რა ორი სახის თვე არსებობს და რატომაა დაბნელება იშვიათი.",
-      "en": "Send the Moon round the Earth and see why it waxes and wanes: the Sun always lights one half, and we see that half from a changing side. Explore the two kinds of month and why eclipses are rare."
-     }
-    },
-    {
-     "id": "seasons",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "წელიწადის დროები",
-      "en": "Seasons"
-     },
-     "summary": {
-      "ka": "დახარე დედამიწის ღერძი, აირჩიე განედი და თარიღი და დააკვირდი, როგორ იცვლება მზის სიმაღლე, დღის ხანგრძლივობა და წელიწადის დროები, სანამ დედამიწა მზის გარშემო მოძრაობს.",
-      "en": "Tilt the Earth's axis, pick a latitude and a date, and watch the Sun's height, the length of the day and the seasons change as the Earth travels round the Sun."
-     }
-    },
-    {
-     "id": "kepler-laws",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "კეპლერის კანონები",
-      "en": "Kepler’s Laws"
-     },
-     "summary": {
-      "ka": "გააწელე ორბიტა, აირჩიე პლანეტა ან კომეტა და ნახე სამივე კანონი მოქმედებაში: ელიფსი და მისი ფოკუსები, ტოლი ფართობები ტოლ დროში და ორბიტასთან ერთად მზარდი წელიწადი.",
-      "en": "Stretch an orbit, pick a planet or a comet and see the three laws at work: the ellipse and its foci, equal areas in equal times, and the year growing with the orbit."
-     }
-    },
-    {
-     "id": "orbits",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ორბიტები და გაქცევის სიჩქარე",
-      "en": "Orbits & Escape Velocity"
-     },
-     "summary": {
-      "ka": "ნიუტონის ზარბაზანი: გაისროლე სულ უფრო სწრაფად — ჩამოვარდება, პლანეტას შემოუვლის თუ სამუდამოდ გაიქცევა.",
-      "en": "Newton’s cannon: launch faster and faster — fall back, circle the planet or escape for good."
-     }
-    },
-    {
-     "id": "lunar-mission",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ფრენა მთვარეზე",
-      "en": "Flight to the Moon"
-     },
-     "summary": {
-      "ka": "მთვარისკენ გადასვლა, თავისუფალი დაბრუნება და მთვარის ორბიტა: გაიმეორე „არტემიდა II“, „აპოლონ-13“ და „აპოლონ-11“ ან შექმენი შენი ტრაექტორია.",
-      "en": "Translunar injection, free return and lunar orbit: fly Artemis II, Apollo 13 and Apollo 11, or design your own trajectory."
-     }
-    },
-    {
-     "id": "lagrange-points",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ლაგრანჟის წერტილები",
-      "en": "Lagrange Points"
-     },
-     "summary": {
-      "ka": "ხუთი ადგილი, სადაც მიზიდულობა და ბრუნვა აწონასწორებს ერთმანეთს. გაუშვი ნაწილაკები L1–L5-ში: სამი გაიქცევა, ორი კი თავის ტროელებს შეინარჩუნებს.",
-      "en": "Five places where gravity and the turning frame balance. Release particles at L1–L5: watch three drift away and two hold their Trojans."
-     }
-    }
-   ]
-  },
-  {
-   "id": "modern",
-   "name": {
-    "ka": "თანამედროვე ფიზიკა",
-    "en": "Modern Physics"
-   },
-   "topics": [
-    {
-     "id": "rutherford-scattering",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "რეზერფორდის ექსპერიმენტი",
-      "en": "Rutherford’s experiment"
-     },
-     "summary": {
-      "ka": "ალფა-ნაწილაკების გაბნევა და ატომის მცირე, დადებითად დამუხტული ბირთვი.",
-      "en": "Alpha-particle scattering and the atom’s small, positively charged nucleus."
-     }
-    },
-    {
-     "id": "atom-model",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ატომის აგებულება",
-      "en": "Atomic Structure"
-     },
-     "summary": {
-      "ka": "ააწყვე ატომები პროტონებისგან, ნეიტრონებისა და ელექტრონებისგან 3D-ში და აღმოაჩინე ელემენტები, იონები და იზოტოპები.",
-      "en": "Build atoms from protons, neutrons and electrons in 3D and discover elements, ions and isotopes."
-     }
-    },
-    {
-     "id": "radioactivity",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "რადიოაქტიურობა და ნახევარდაშლის პერიოდი",
-      "en": "Radioactivity & Half-Life"
-     },
-     "summary": {
-      "ka": "დააკვირდი, როგორ იშლება არამდგრადი ატომები შემთხვევით, შეადარე რაოდენობა ნახევარდაშლის კანონს და ნახე, რატომ მიჰყვება დიდი ნიმუში გლუვ მრუდს.",
-      "en": "Watch unstable atoms decay by chance, compare the count with the law of half-life and see why large samples follow a smooth curve."
-     }
-    },
-    {
-     "id": "nuclear-fission",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ბირთვული გაყოფა და ჯაჭვური რეაქცია",
-      "en": "Nuclear fission and chain reactions"
-     },
-     "summary": {
-      "ka": "ბირთვის გაყოფა, ნეიტრონების გამრავლება და ჯაჭვური რეაქციის მართვა.",
-      "en": "Nuclear splitting, neutron multiplication and control of a chain reaction."
-     }
-    },
-    {
-     "id": "superfluid-helium",
-     "ready": true,
-     "important": true,
-     "title": {
-      "ka": "ჰელიუმის ზედენადობა: ანდრონიკაშვილის ცდა",
-      "en": "Superfluid Helium: Andronikashvili's Experiment"
-     },
-     "summary": {
-      "ka": "თხევად ჰელიუმში თხელი დისკოების დასტა ჩამოკიდე და დააკვირდი, როგორ ქანაობს ბრუნვითი ქანქარა უფრო სწრაფად 2.17 K-ზე დაბლა: ზედენადი უკან რჩება. პერიოდიდან იპოვე ზედენადი ჰელიუმის წილი.",
-      "en": "Hang a stack of thin discs in liquid helium and watch the torsion pendulum swing faster below 2.17 K: the superfluid is left behind. Find the share of superfluid helium from the period."
-     }
-    },
-    {
-     "id": "relativity",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ფარდობითობის თეორია",
-      "en": "Theory of Relativity"
-     },
-     "summary": {
-      "ka": "შეადარე მოძრავი და უძრავი საათები, დროის შენელება და სიგრძის შეკუმშვა.",
-      "en": "Compare moving and stationary clocks, time dilation and length contraction."
-     }
-    },
-    {
-     "id": "spacetime-curvature",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "სივრცე-დროის გამრუდება",
-      "en": "Spacetime Curvature"
-     },
-     "summary": {
-      "ka": "დაათვალიერე გამრუდების 3D ანალოგია და შეადარე სფერული სხეულების მიზიდულობა.",
-      "en": "Explore a 3D curvature analogy and compare gravity around spherical bodies."
-     }
-    },
-    {
-     "id": "black-hole",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "შავი ხვრელები",
-      "en": "Black Holes"
-     },
-     "summary": {
-      "ka": "გამოიკვლიე მოვლენათა ჰორიზონტი, გრავიტაციული საათები და სინათლის წითელი წანაცვლება.",
-      "en": "Explore the event horizon, gravitational clocks and light redshift."
-     }
-    },
-    {
-     "id": "singularity",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "სინგულარობა",
-      "en": "Singularity"
-     },
-     "summary": {
-      "ka": "დააკვირდი რადიალურ ვარდნას შავი ხვრელის ჰორიზონტის გავლით და შეისწავლე კლასიკური მოდელის ზღვარი.",
-      "en": "Follow radial free fall through a black-hole horizon and explore the limits of the classical model."
-     }
-    },
-    {
-     "id": "quantum-black-hole",
-     "ready": true,
-     "important": true,
-     "title": {
-      "ka": "კვანტური შავი ხვრელი — დვალი და გომესი",
-      "en": "Quantum black hole — Dvali and Gomez"
-     },
-     "summary": {
-      "ka": "თეორიულ კვანტურ N-მოდელში შავი ხვრელის ზომა და მასა კვანტების საშუალო რაოდენობის შემცირებისას მცირდება, ტემპერატურა კი იზრდება.",
-      "en": "In the theoretical quantum N-portrait, black-hole size and mass decrease as the mean number of quanta falls, while temperature rises."
-     }
-    },
-    {
-     "id": "higgs-boson",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "სტანდარტული მოდელი და ჰიგსის ბოზონი",
-      "en": "Standard Model & the Higgs Boson"
-     },
-     "summary": {
-      "ka": "შეაჯიბრე ნაწილაკები სინათლეს ჰიგსის ველში და შექმენი ჰიგსის ბოზონი კოლაიდერში — 3D-ში.",
-      "en": "Race particles against light through the Higgs field and create a Higgs boson in a collider — in 3D."
-     }
-    }
-   ]
-  },
-  {
-   "id": "quantum",
-   "name": {
-    "ka": "კვანტური მექანიკა",
-    "en": "Quantum Mechanics"
-   },
-   "topics": [
-    {
-     "id": "photoelectric",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ფოტოეფექტი",
-      "en": "Photoelectric Effect"
-     },
-     "summary": {
-      "ka": "გაანათე ლითონი და ამოაგდე ელექტრონები: გაიგე, რატომ აქვს მნიშვნელობა სინათლის ფერს და არა სიკაშკაშეს, და ელექტრონების ენერგია ძაბვით გაზომე.",
-      "en": "Shine light on a metal and knock out electrons: discover why the colour of light matters and brightness does not, and measure the electrons' energy with a voltage."
-     }
-    },
-    {
-     "id": "quantum-double-slit",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ორმაგი ჭრილი: ფოტონები სათითაოდ",
-      "en": "Double slit: one photon at a time"
-     },
-     "summary": {
-      "ka": "დააგროვე ფოტონების ცალკეული დაფიქსირებები და დაინახე ინტერფერენციული სურათი. შეცვალე ტალღის სიგრძე და ჭრილების დაშორება, შემდეგ შეადარე წერტილები პროგნოზირებულ ალბათობებს.",
-      "en": "Collect individual photon detections and watch an interference pattern emerge. Change the wavelength and slit separation, then compare the dots with the predicted probabilities."
-     }
-    },
-    {
-     "id": "atomic-spectra",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ატომის ენერგეტიკული დონეები და სპექტრი",
-      "en": "Atomic energy levels and spectra"
-     },
-     "summary": {
-      "ka": "ენერგეტიკულ დონეებს შორის გადასვლები და გამოსხივების სპექტრული ხაზები.",
-      "en": "Transitions between energy levels and the resulting emission lines."
-     }
-    },
-    {
-     "id": "particle-in-a-box",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "ნაწილაკი ყუთში",
-      "en": "Particle in a box"
-     },
-     "summary": {
-      "ka": "რატომ აქვს ჩაკეტილ ელექტრონს მხოლოდ გარკვეული ენერგიები და სად შეიძლება მისი აღმოჩენა.",
-      "en": "Why a trapped electron has only certain energies, and where it can be found."
-     }
-    },
-    {
-     "id": "quantum-tunneling",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "კვანტური გვირაბული ეფექტი",
-      "en": "Quantum tunneling"
-     },
-     "summary": {
-      "ka": "ნაწილაკის ენერგიისა და ბარიერის ზომის გავლენა ბარიერში გავლის ალბათობაზე.",
-      "en": "How particle energy and barrier dimensions affect transmission probability."
-     }
-    },
-    {
-     "id": "schrodinger-cat",
-     "ready": true,
-     "important": false,
-     "title": {
-      "ka": "შრედინგერის კატა",
-      "en": "Schrödinger's cat"
-     },
-     "summary": {
-      "ka": "აზრობრივი ექსპერიმენტი ერთი ატომითა და მძინარე კატით: რას წინასწარმეტყველებს კვანტური მექანიკა ყუთის გახსნამდე.",
-      "en": "A thought experiment with one atom and a sleeping cat: what quantum mechanics predicts before you open the box."
-     }
+     "topics": [
+      {
+       "id": "pcr",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "PCR: გენის მილიარდი ასლი",
+        "en": "PCR: copying a gene a billion times"
+       },
+       "summary": {
+        "ka": "გაცხელება, გაგრილება, კოპირება: ყოველ ციკლში დნმ-ის რაოდენობა ორმაგდება.",
+        "en": "Heat, cool, copy: the amount of DNA doubles in every cycle."
+       }
+      },
+      {
+       "id": "gel-electrophoresis",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "დნმ-ის „თითის ანაბეჭდი“",
+        "en": "DNA fingerprints"
+       },
+       "summary": {
+        "ka": "ელექტრული ველი დნმ-ის ნაწილებს სიგრძის მიხედვით ალაგებს: შეადარე ნიმუშები და იპოვე დამთხვევა.",
+        "en": "An electric field sorts pieces of DNA by length: compare samples and find the match."
+       }
+      },
+      {
+       "id": "dna-sequencing",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "დნმ-ის წაკითხვა",
+        "en": "Reading DNA"
+       },
+       "summary": {
+        "ka": "ააწყვე გენომი ათასობით მოკლე, ერთმანეთზე გადამფარავი ნაწილისგან.",
+        "en": "Put a genome together from thousands of short, overlapping pieces."
+       }
+      },
+      {
+       "id": "genetic-engineering",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "გენური ინჟინერია",
+        "en": "Genetic engineering"
+       },
+       "summary": {
+        "ka": "ჩასვი ადამიანის გენი ბაქტერიაში და აწარმოებინე ინსულინი.",
+        "en": "Insert a human gene into a bacterium and make it produce insulin."
+       }
+      },
+      {
+       "id": "crispr",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "CRISPR: გენების რედაქტირება",
+        "en": "CRISPR: editing genes"
+       },
+       "summary": {
+        "ka": "აირჩიე გიდი, იპოვე გენომში სწორი ადგილი და მოერიდე არასწორ ადგილას გაჭრას.",
+        "en": "Choose a guide, find the right place in the genome and avoid cutting the wrong one."
+       }
+      },
+      {
+       "id": "mrna-vaccine",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "მრნმ-ვაქცინა",
+        "en": "The mRNA vaccine"
+       },
+       "summary": {
+        "ka": "შეტყობინება ორგანიზმს ვირუსის ცნობას ასწავლის და შემდეგ იშლება.",
+        "en": "A message teaches the body to recognise a virus and then disappears."
+       }
+      },
+      {
+       "id": "cell-reprogramming",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "უჯრედის გადაპროგრამება",
+        "en": "Turning a cell back in time"
+       },
+       "summary": {
+        "ka": "რამდენიმე ფაქტორი კანის უჯრედს კვლავ ღეროვან უჯრედად აქცევს.",
+        "en": "A few factors make a skin cell a stem cell again."
+       }
+      },
+      {
+       "id": "cancer-immunotherapy",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "იმუნური უჯრედები კიბოს წინააღმდეგ",
+        "en": "Teaching immune cells to fight cancer"
+       },
+       "summary": {
+        "ka": "გაწვრთნილი იმუნური უჯრედები სიმსივნეს ხვდება: რაზეა დამოკიდებული, ვინ გაიმარჯვებს?",
+        "en": "Trained immune cells meet a tumour: what decides who wins?"
+       }
+      },
+      {
+       "id": "microbiome",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "მიკრობიომი",
+        "en": "The microbiome"
+       },
+       "summary": {
+        "ka": "ჩვენში ტრილიონობით ბაქტერია ცხოვრობს: დაარღვიე წონასწორობა და ნახე, როგორ აღდგება.",
+        "en": "Trillions of bacteria live in us: disturb the balance and see how it recovers."
+       }
+      },
+      {
+       "id": "synthetic-biology",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "სინთეზური ბიოლოგია",
+        "en": "Synthetic biology"
+       },
+       "summary": {
+        "ka": "ააწყვე გენური წრედი, რომელიც უჯრედს ნათურასავით აციმციმებს.",
+        "en": "Build a genetic circuit that makes a cell blink like a lamp."
+       }
+      },
+      {
+       "id": "protein-structure-ai",
+       "ready": false,
+       "important": false,
+       "title": {
+        "ka": "ხელოვნური ინტელექტი და ცილის ფორმა",
+        "en": "AI and the shape of proteins"
+       },
+       "summary": {
+        "ka": "როგორ წინასწარმეტყველებს კომპიუტერი ცილის ფორმას თანმიმდევრობით და რამდენად დარწმუნებულია.",
+        "en": "How a computer predicts a protein’s shape from its sequence, and how sure it is."
+       }
+      }
+     ]
     }
    ]
   }
