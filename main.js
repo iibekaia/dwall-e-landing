@@ -26,6 +26,20 @@
     }),
   );
 
+  /* ---------- The apps open in the language of this page ---------- */
+  // Each app keeps its settings on its own address, so the language goes along in the link. The apps read it in
+  // dwall-e/libs/core/src/subjects.ts (readSubjectLink). It is added on use: the links in the page stay clean.
+  const carryLanguage = (e) => {
+    const link = e.target instanceof Element ? e.target.closest('a[href]') : null;
+    if (!link || !/^(physics|biology)\.dwall-e\.ge$/.test(link.hostname)) return;
+    const url = new URL(link.href);
+    url.searchParams.set('subject-chosen', '1');
+    url.searchParams.set('language', lang);
+    link.href = url.href;
+  };
+  // "pointerdown" comes before a middle click, the link menu and dragging; "click" covers the keyboard.
+  for (const type of ['pointerdown', 'click']) document.addEventListener(type, carryLanguage, { capture: true });
+
   /* ---------- Theme ---------- */
   const themeToggle = document.getElementById('theme-toggle');
   const nameTheme = () => {

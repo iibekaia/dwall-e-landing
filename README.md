@@ -13,6 +13,8 @@ No runtime dependencies.
 | Biology | https://biology.dwall-e.ge/ | none yet, browser only |
 
 A link to one simulation is `https://<subject>.dwall-e.ge/sim/<topic id>`.
+When a visitor follows a link to an app, `main.js` adds `?subject-chosen=1&language=<ka|en>`, so the app opens in the
+language of the page. The app keeps that language and removes the parameters from the address.
 
 ## Structure
 
