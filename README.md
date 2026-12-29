@@ -37,7 +37,8 @@ language of the page. The app keeps that language and removes the parameters fro
 The page is one descent from space to the atom: space, orbit, sky, meadow, the laboratory under it, plant cells, photons, atom.
 A scene is a `<section class="scene" data-scale="…">`, where `data-scale` is its size in metres; the ruler (a label in the top
 bar on phones) moves between these sizes in powers of ten. The robot flies to the `.spot` element of the current scene. A
-scene without one, such as the laboratory, sends it to the ruler, small. The page has one look, without a light theme.
+scene without one, such as the laboratory, sends it to the ruler, small. The page shows no scroll bar: the ruler can be
+dragged or pressed instead. The page has one look, without a light theme.
 With "reduce motion" switched on in the system nothing swings or flies.
 
 ## Presenting

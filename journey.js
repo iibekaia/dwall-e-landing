@@ -7,6 +7,7 @@
   const ruler = document.getElementById('ruler');
   const mark = ruler.querySelector('b');
   const depth = document.getElementById('depth');
+  const hint = document.getElementById('hint');
   const scenes = [...document.querySelectorAll('[data-scale]')];
   const railSpot = ruler.querySelector('.spot');
   const irises = [...fly.querySelectorAll('.iris')];
@@ -31,6 +32,7 @@
   };
   function frame(now) {
     request = 0;
+    hint.classList.toggle('gone', window.scrollY > 40);
     const middle = window.innerHeight / 2;
     const tops = scenes.map((s) => s.getBoundingClientRect().top);
     const i = Math.max(0, tops.findLastIndex((top) => top <= middle));
@@ -83,6 +85,37 @@
   addEventListener('resize', wake);
   new ResizeObserver(wake).observe(document.body);
   wake();
+
+  /* ---------- The ruler is also the scroll bar: drag its label, or press anywhere on it ---------- */
+  const START = 120; // where the label can stand: from 120px below the top of the ruler to 40px above its end (styles.css)
+  const END = 40;
+  let grip = 0; // from the pointer to the middle of the label
+  const scrollToPointer = (y, behavior) => {
+    const box = ruler.getBoundingClientRect();
+    const length = box.height - START - END;
+    const place = y + grip - box.top - START;
+    const way = Math.min(1, Math.max(0, place / length)) * (scenes.length - 1);
+    const i = Math.min(scenes.length - 2, Math.floor(way));
+    const top = (s) => s.getBoundingClientRect().top + window.scrollY;
+    const target = top(scenes[i]) + (way - i) * (top(scenes[i + 1]) - top(scenes[i])) - window.innerHeight / 2;
+    // The last bit of the ruler leads from the atom to the end of the page.
+    const after = Math.min(1, Math.max(0, (place - length) / END));
+    const bottom = document.documentElement.scrollHeight - window.innerHeight;
+    window.scrollTo({ top: target + (bottom - target) * after, behavior });
+  };
+  ruler.addEventListener('pointerdown', (e) => {
+    if (e.button !== 0) return;
+    e.preventDefault();
+    ruler.setPointerCapture(e.pointerId);
+    ruler.classList.add('held');
+    const label = middleOf(mark);
+    grip = mark.contains(e.target) ? label.y - e.clientY : 0;
+    if (e.target !== mark) scrollToPointer(e.clientY, reducedMotion ? 'instant' : 'smooth');
+  });
+  ruler.addEventListener('pointermove', (e) => {
+    if (ruler.classList.contains('held')) scrollToPointer(e.clientY, 'instant');
+  });
+  for (const end of ['pointerup', 'pointercancel', 'lostpointercapture']) ruler.addEventListener(end, () => ruler.classList.remove('held'));
 
   /* ---------- Its eyes follow the pointer, or the thing that moves in a scene (demo.js) ---------- */
   window.lookAt = (x, y) => {
