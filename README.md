@@ -27,7 +27,7 @@ language of the page. The app keeps that language and removes the parameters fro
 | `tools/texts.cjs` | All page texts in Georgian and English |
 | `data/topics.json` | Topics of both subjects (titles, areas, ready or planned), generated |
 | `media/ka`, `media/en` | Videos (`.mp4`, H.264), posters (`.jpg`), app screenshots and `og.jpg`, generated |
-| `assets/` | Logo, favicon and the Noto Sans Georgian font (SIL OFL, see `assets/fonts/OFL.txt`) |
+| `assets/` | Logo, favicon and the fonts: Noto Sans Georgian for text (SIL OFL, see `assets/fonts/OFL.txt`) and Eurostile GEO_Mt Bold by Merab Getsadze for large titles (marked free for personal and commercial use on [typeface.ge](https://typeface.ge/ka/font/Eurostile+GEOMt)) |
 | `tools/` | Scripts that regenerate the data, pages and media |
 
 ## Presenting
