@@ -13,6 +13,7 @@
  *   data-topic="id"         title of a topic
  *   data-clip="id"          poster and source of a video;  data-shot="name": an app screenshot (data-alt = text key)
  *   data-map="subject"      the list of all topics of a subject
+ * demo.* and scale.* texts go to demo.js and journey.js in #demo-text.
  * The <!-- seo --> block in <head> gets the title, description, canonical and hreflang links, Open Graph tags and
  * JSON-LD. The result needs no JavaScript to be read. Running the script twice gives the same result.
  */
@@ -150,7 +151,7 @@ function setAttr(tag, name, value) {
 function render(template, lang) {
   const text = (key) => textOf(lang, key);
   const media = (name) => `media/${lang}/${name}`;
-  const demo = Object.fromEntries(Object.keys(TEXT[lang]).filter((k) => k.startsWith('demo.')).map((k) => [k.slice(5), text(k)]));
+  const demo = Object.fromEntries(Object.keys(TEXT[lang]).filter((k) => /^(demo|scale)\./.test(k)).map((k) => [k.replace(/^demo\./, ''), text(k)]));
   let html = template
     .replace(/<html lang="[^"]*"/, `<html lang="${lang}"`)
     .replace(/(<!-- seo[^>]*-->\n)[\s\S]*?(\s*<!-- \/seo -->)/, (_, open, close) => `${open}${seoBlock(lang)}${close.startsWith('\n') ? close : '\n' + close}`)
@@ -158,7 +159,6 @@ function render(template, lang) {
     .replace(/<[^>]*\bdata-i18n-title="([^"]+)"[^>]*>/g, (tag, key) => setAttr(tag, 'title', text(key)))
     .replace(/<[^>]*\bclass="icon-btn close"[^>]*>/g, (tag) => setAttr(tag, 'aria-label', text('close')))
     .replace(/<[^>]*\bdata-i18n-label="([^"]+)"[^>]*>/g, (tag, key) => setAttr(tag, 'aria-label', text(key)))
-    .replace(/<button[^>]*\bid="theme-toggle"[^>]*>/, (tag) => setAttr(setAttr(setAttr(tag, 'data-light', text('theme.light')), 'data-dark', text('theme.dark')), 'aria-label', text('theme.light')))
     .replace(/(<figcaption data-topic="([^"]+)">)[^<]*(<\/figcaption>)/g, (_, open, id, close) => open + esc(topicTitle(lang, id)) + close)
     .replace(/<figure [^>]*\bdata-open="([^"]+)"[^>]*>/g, (tag, id) => setAttr(tag, 'data-title', topicTitle(lang, id)))
     .replace(/<img [^>]*\bdata-shot="([^"]+)" data-alt="([^"]+)"[^>]*>/g, (_, shot, alt) =>

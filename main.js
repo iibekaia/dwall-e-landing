@@ -1,4 +1,4 @@
-// dwall-e landing: language, theme, videos and presentation mode. No dependencies.
+// dwall-e landing: language, videos and presentation mode. No dependencies.
 // The texts are already in the page (tools/build-pages.cjs writes one page per language).
 (() => {
   const root = document.documentElement;
@@ -39,21 +39,6 @@
   };
   // "pointerdown" comes before a middle click, the link menu and dragging; "click" covers the keyboard.
   for (const type of ['pointerdown', 'click']) document.addEventListener(type, carryLanguage, { capture: true });
-
-  /* ---------- Theme ---------- */
-  const themeToggle = document.getElementById('theme-toggle');
-  const nameTheme = () => {
-    const label = root.dataset.theme === 'dark' ? themeToggle.dataset.light : themeToggle.dataset.dark;
-    themeToggle.title = label;
-    themeToggle.setAttribute('aria-label', label);
-  };
-  themeToggle.addEventListener('click', () => {
-    const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
-    window.applyTheme(theme);
-    store.set('dwall-e-landing-theme', theme);
-    nameTheme();
-  });
-  nameTheme();
 
   /* ---------- "Start" menu ---------- */
   const menu = document.querySelector('.start');
